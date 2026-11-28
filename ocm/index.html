@@ -203,7 +203,7 @@ ul.clean li.gh.g-ocm{color:#ff4a5c}
       <li>Nuovi <b>partner, brand e clienti B2B</b> inseriti con testi e immagini.</li>
       <li>Aggiornamenti ordinari dei contenuti, nello stile del sito.</li>
       <li>Un referente dedicato, tempi di inserimento rapidi.</li>
-      <li>Restyling o nuove sezioni grafiche: su richiesta, a parte.</li>
+      <li>Lavorazioni straordinarie o nuove pagine: quotazione su richiesta.</li>
     </ul>
   </div>
   <img class="mascot float" src="media/mascotte-fuoristrada.png" alt="" style="height:52%">
@@ -217,9 +217,8 @@ ul.clean li.gh.g-ocm{color:#ff4a5c}
       <li><b>Instagram e Facebook</b>: i canali principali di OCM.</li>
       <li><b>TikTok</b>: gestito da noi, insieme agli altri.</li>
       <li><b>YouTube</b>: gestito da noi, insieme agli altri.</li>
-      <li><b>LinkedIn</b>: partner e B2B, nella gestione completa.</li>
+      <li><b>LinkedIn</b>: gestito da noi, insieme agli altri.</li>
     </ul>
-    <p class="note">Mr. The Wake, sport, eventi e partner. Voce in inglese, sottotitoli italiano e francese.</p>
   </div>
   <img class="mascot float" src="media/mascotte-moto-acqua.png" alt="" style="height:64%">
 </section>
@@ -288,7 +287,6 @@ ul.clean li.gh.g-ocm{color:#ff4a5c}
       <div class="card"><div class="k"></div><h3>Lettori</h3><p>Traffico verso gli articoli di OCM News, per far crescere la testata.</p></div>
       <div class="card"><div class="k"></div><h3>Partner e B2B</h3><p>Contatti da aziende e brand interessati al club.</p></div>
     </div>
-    <p class="note">Il budget delle campagne resta vostro e lo concordiamo insieme. Google Ads: da valutare in un secondo momento.</p>
   </div>
 </section>
 
@@ -304,7 +302,7 @@ ul.clean li.gh.g-ocm{color:#ff4a5c}
     <div class="grid g2" style="margin-top:36px">
       <div class="pk">
         <h3>Contenuti</h3>
-        <div class="price"><span data-a>3.500</span> € <small>al mese</small></div>
+        <div class="price"><span data-a>4.650</span> € <small>al mese</small></div>
         <ul class="clean">
           <li class="gh g-ocm">OCM · il club</li>
           <li>Profilo: <b data-o>8</b> contenuti al mese, su tutti i canali</li>
@@ -319,13 +317,11 @@ ul.clean li.gh.g-ocm{color:#ff4a5c}
       </div>
       <div class="pk hi">
         <h3>Gestione completa <span class="badge">consigliata</span></h3>
-        <div class="price"><span data-b>4.500</span> € <small>al mese</small></div>
+        <div class="price"><span data-b>5.350</span> € <small>al mese</small></div>
         <ul class="clean">
           <li>Tutto quello della formula Contenuti</li>
           <li><b>Pubblichiamo noi</b> su tutti i canali, ogni mese</li>
           <li>Storie e risposte ai messaggi</li>
-          <li class="gh g-ocm">In più per OCM</li>
-          <li>LinkedIn per partner e B2B</li>
           <li class="gh g-news">In più per OCM News</li>
           <li>Newsletter della testata</li>
         </ul>
@@ -338,10 +334,9 @@ ul.clean li.gh.g-ocm{color:#ff4a5c}
   <div class="wrap">
     <div class="eyebrow">Opzioni in più</div>
     <h2>Altri canali, <em>quando vorrete.</em></h2>
-    <p>Per chi sceglie la formula Contenuti, o per aggiungere canali alla testata.</p>
-    <div class="grid g3" style="margin-top:36px">
+    <p>Per aggiungere canali alla testata.</p>
+    <div class="grid g2" style="margin-top:36px">
       <div class="card"><h3>Substack OCM News</h3><p>La newsletter della testata: una selezione degli articoli ogni settimana. Inclusa nella Gestione completa.</p><div class="pk" style="border:0;padding:0;background:none"><div class="price" style="font-size:34px">300 € <small>al mese</small></div></div></div>
-      <div class="card"><h3>LinkedIn OCM</h3><p>Contenuti per partner, aziende e B2B. Incluso nella Gestione completa.</p><div class="pk" style="border:0;padding:0;background:none"><div class="price" style="font-size:34px">300 € <small>al mese</small></div></div></div>
       <div class="card"><h3>OCM News su altri canali</h3><p>TikTok, YouTube o LinkedIn anche per la testata.</p><div class="pk" style="border:0;padding:0;background:none"><div class="price" style="font-size:34px">200 € <small>a canale</small></div></div></div>
     </div>
   </div>
@@ -408,7 +403,7 @@ els.forEach(function(e){io.observe(e)});})();
 <script>
 (function(){var st={o:8,n:8};
 function fmt(x){return String(x).replace(/\B(?=(\d{3})+(?!\d))/g,'.')}
-function calc(){var a=3500+(st.o-8)/4*600+(st.n-8)/4*150;a=Math.round(a/50)*50;var b=a+1000;
+function calc(){var a=4000+(st.o-4)/4*500+(st.n-4)/4*150;a=Math.round(a/50)*50;var b=a+700;
 [['[data-a]',a],['[data-b]',b]].forEach(function(q){var e=document.querySelector(q[0]);e.classList.add('flip');setTimeout(function(){e.textContent=fmt(q[1]);e.classList.remove('flip')},200)});
 document.querySelectorAll('[data-o]').forEach(function(e){e.textContent=st.o});document.querySelectorAll('[data-nn]').forEach(function(e){e.textContent=st.n});}
 document.querySelectorAll('.vol').forEach(function(g){var k=g.getAttribute('data-k');g.querySelectorAll('button').forEach(function(b){b.addEventListener('click',function(){st[k]=+b.getAttribute('data-v');g.querySelectorAll('button').forEach(function(x){x.classList.toggle('on',x===b)});calc()})})});})();
