@@ -136,6 +136,20 @@ h3{font-size:22px;font-weight:700;letter-spacing:.12em;text-transform:uppercase}
 .vol button.on{background:var(--oro);color:var(--nero)}
 .price span{display:inline-block;transition:transform .3s,opacity .3s}
 .price span.flip{transform:translateY(-8px);opacity:0}
+
+.part{min-height:78vh;display:flex;align-items:center;padding:72px 6vw;position:relative;overflow:hidden;border-top:1px solid rgba(201,169,97,.25)}
+.part .wrap{max-width:1200px;width:100%;padding-right:32%}
+.part .pn{font-family:var(--serif);font-weight:800;font-size:clamp(120px,16vw,240px);line-height:.8;color:transparent;-webkit-text-stroke:2px var(--oro);opacity:.55;margin-bottom:20px}
+.part h2{font-size:clamp(52px,7vw,104px)}
+.p-ocm{background:radial-gradient(ellipse at 80% 60%,rgba(228,12,36,.16),transparent 55%),#0f0e0c}
+.p-ocm .pn{-webkit-text-stroke-color:#E40C24}
+.p-news{background:radial-gradient(ellipse at 80% 60%,rgba(212,188,140,.16),transparent 55%),#0f0e0c}
+.p-both{background:linear-gradient(90deg,rgba(228,12,36,.08),rgba(212,188,140,.1)),#0f0e0c}
+.part .mascot{height:70%;right:6vw}
+.p-both .mascot{height:auto;width:min(38vw,560px);bottom:auto;top:38%;right:4vw}
+ul.clean li.gh{font-size:12px;font-weight:700;letter-spacing:.26em;text-transform:uppercase;color:var(--oro);border-bottom:0;padding:18px 0 2px}
+ul.clean li.gh.g-ocm{color:#ff4a5c}
+@media (max-width:860px){.part{min-height:auto;flex-direction:column}.part .wrap{padding-right:0}.part .mascot{position:static;display:block;width:55%;max-width:240px;height:auto!important;margin:30px auto 0}}
 </style>
 </head>
 <body>
@@ -171,9 +185,19 @@ h3{font-size:22px;font-weight:700;letter-spacing:.12em;text-transform:uppercase}
   <div class="marquee"><div class="track"><img src="media/mascotte-ocm-ai-pilot-standard.png" alt=""><img src="media/mascotte-bici.png" alt=""><img src="media/mascotte-chef.png" alt=""><img src="media/mascotte-tshirt-jeans.png" alt=""><img src="media/mascotte-sub-pinne.png" alt=""><img src="media/mascotte-viaggio-valigia.png" alt=""><img src="media/mascotte-astronauta.png" alt=""><img src="media/mascotte-fuoristrada.png" alt=""><img src="media/mascotte-smoking-2.png" alt=""><img src="media/mascotte-cameriere-laptop.png" alt=""><img src="media/mascotte-moto-acqua.png" alt=""><img src="media/mascotte-razzo.png" alt=""><img src="media/mascotte-ocm-ai-pilot-standard.png" alt=""><img src="media/mascotte-bici.png" alt=""><img src="media/mascotte-chef.png" alt=""><img src="media/mascotte-tshirt-jeans.png" alt=""><img src="media/mascotte-sub-pinne.png" alt=""><img src="media/mascotte-viaggio-valigia.png" alt=""><img src="media/mascotte-astronauta.png" alt=""><img src="media/mascotte-fuoristrada.png" alt=""><img src="media/mascotte-smoking-2.png" alt=""><img src="media/mascotte-cameriere-laptop.png" alt=""><img src="media/mascotte-moto-acqua.png" alt=""><img src="media/mascotte-razzo.png" alt=""></div></div>
 </section>
 
+<section class="part p-ocm">
+  <div class="wrap">
+    <div class="pn">01</div>
+    <div class="eyebrow">Parte prima · Il club</div>
+    <h2>Offroad <em>Club Monaco.</em></h2>
+    <p>Il sito ufficiale e il profilo del club: partner, brand, sport, eventi e Mr. The Wake.</p>
+  </div>
+  <img class="mascot float" src="media/mascotte-ocm-ai-pilot-standard.png" alt="">
+</section>
+
 <section class="slide withm">
   <div class="wrap">
-    <div class="eyebrow">01 · Sito OCM</div>
+    <div class="eyebrow">OCM · Il sito</div>
     <h2>Il sito che cresce <em>con il club.</em></h2>
     <ul class="clean" style="max-width:760px">
       <li>Nuovi <b>partner, brand e clienti B2B</b> inseriti con testi e immagini.</li>
@@ -187,7 +211,7 @@ h3{font-size:22px;font-weight:700;letter-spacing:.12em;text-transform:uppercase}
 
 <section class="slide withm alt">
   <div class="wrap">
-    <div class="eyebrow">02 · Comunicazione</div>
+    <div class="eyebrow">OCM · La comunicazione</div>
     <h2>Un linguaggio, <em>su ogni canale.</em></h2>
     <ul class="clean" style="max-width:640px">
       <li><b>Instagram e Facebook</b>: i canali principali di OCM.</li>
@@ -200,21 +224,30 @@ h3{font-size:22px;font-weight:700;letter-spacing:.12em;text-transform:uppercase}
   <img class="mascot float" src="media/mascotte-moto-acqua.png" alt="" style="height:64%">
 </section>
 
+<section class="part p-news">
+  <div class="wrap">
+    <div class="pn">02</div>
+    <div class="eyebrow">Parte seconda · La testata</div>
+    <h2>OCM <em>News.</em></h2>
+    <p>Il magazine di Monaco e del mondo intero: articoli online, trovati da Google, con un profilo social tutto suo.</p>
+  </div>
+  <img class="mascot float" src="media/mascotte-cameriere-laptop.png" alt="">
+</section>
+
 <section class="slide withm">
   <div class="wrap">
-    <div class="eyebrow">03 · OCM News</div>
+    <div class="eyebrow">OCM News · Il sito</div>
     <h2>Gli articoli della redazione, <em>trovati da Google.</em></h2>
     <div class="grid g2 steps" style="margin-top:40px">
       <div class="card"><div class="k"></div><h3>Pubblicazione</h3><p>La redazione invia gli articoli già scritti: li pubblichiamo con immagini, categorie e titoli curati.</p></div>
       <div class="card"><div class="k"></div><h3>Google</h3><p>Il sito non blocca Google, ma non risulta ancora registrato: lo colleghiamo a Search Console e inviamo le mappe del sito.</p></div>
     </div>
   </div>
-  <img class="mascot float" src="media/mascotte-cameriere-laptop.png" alt="" style="height:72%">
 </section>
 
 <section class="slide withm alt">
   <div class="wrap">
-    <div class="eyebrow">03 · OCM News sui social</div>
+    <div class="eyebrow">OCM News · I social</div>
     <h2>OCM News arriva <em>su Instagram, prima di Natale.</em></h2>
     <p>Partiamo da zero, quindi il profilo deve nascere già pieno e riconoscibile. Il lancio in tre momenti.</p>
     <div class="grid g3 steps" style="margin-top:40px">
@@ -228,16 +261,26 @@ h3{font-size:22px;font-weight:700;letter-spacing:.12em;text-transform:uppercase}
 
 <section class="slide alt">
   <div class="wrap">
-    <div class="eyebrow">I due profili Instagram</div>
+    <div class="eyebrow">OCM e OCM News · I due profili</div>
     <h2>Due profili, <em>un solo linguaggio.</em></h2>
     <p>Il club e la sua testata, riconoscibili a colpo d'occhio. Un'anteprima di come potrebbero apparire.</p>
     <img src="media/mockup-profili.jpg" alt="Mockup dei profili Instagram di OCM e OCM News" style="width:100%;max-width:1000px;display:block;margin:40px auto 0;border-radius:8px">
   </div>
 </section>
 
+<section class="part p-both">
+  <div class="wrap">
+    <div class="pn">03</div>
+    <div class="eyebrow">Per entrambi</div>
+    <h2>Campagne <em>e risultati.</em></h2>
+    <p>Un solo budget Meta, diviso tra il club e la testata, con obiettivi chiari.</p>
+  </div>
+  <img class="mascot float" src="media/mascotte-razzo.png" alt="">
+</section>
+
 <section class="slide withm">
   <div class="wrap">
-    <div class="eyebrow">04 · Campagne Meta</div>
+    <div class="eyebrow">Per entrambi · Campagne Meta</div>
     <h2>Dalle visualizzazioni <em>agli obiettivi.</em></h2>
     <p>Oggi il budget va su campagne a interazione: tante visualizzazioni, poco altro. Proponiamo di dividerlo su tre obiettivi chiari, misurati ogni mese.</p>
     <div class="grid g3 steps" style="margin-top:40px">
@@ -247,7 +290,6 @@ h3{font-size:22px;font-weight:700;letter-spacing:.12em;text-transform:uppercase}
     </div>
     <p class="note">Il budget delle campagne resta vostro e lo concordiamo insieme. Google Ads: da valutare in un secondo momento.</p>
   </div>
-  <img class="mascot float" src="media/mascotte-razzo.png" alt="" style="height:30%">
 </section>
 
 <section class="slide alt" id="formule">
@@ -264,13 +306,15 @@ h3{font-size:22px;font-weight:700;letter-spacing:.12em;text-transform:uppercase}
         <h3>Contenuti</h3>
         <div class="price"><span data-a>3.500</span> € <small>al mese</small></div>
         <ul class="clean">
-          <li>Profilo OCM: <b data-o>8</b> contenuti al mese, su tutti i canali</li>
-          <li>Sito OCM: partner, brand e B2B</li>
-          <li>OCM News: pubblicazione articoli e Google</li>
-          <li>Profilo OCM News: <b data-nn>8</b> post al mese, Instagram e Facebook</li>
-          <li>Gestione campagne Meta</li>
-          <li>Piano editoriale e report mensile</li>
-          <li>I contenuti OCM li pubblicate voi</li>
+          <li class="gh g-ocm">OCM · il club</li>
+          <li>Profilo: <b data-o>8</b> contenuti al mese, su tutti i canali</li>
+          <li>Sito: partner, brand e B2B</li>
+          <li class="gh g-news">OCM News · la testata</li>
+          <li>Profilo: <b data-nn>8</b> post al mese, Instagram e Facebook</li>
+          <li>Sito: pubblicazione articoli e Google</li>
+          <li class="gh">Per entrambi</li>
+          <li>Campagne Meta, piano editoriale, report mensile</li>
+          <li>I contenuti li pubblicate voi</li>
         </ul>
       </div>
       <div class="pk hi">
@@ -280,8 +324,10 @@ h3{font-size:22px;font-weight:700;letter-spacing:.12em;text-transform:uppercase}
           <li>Tutto quello della formula Contenuti</li>
           <li><b>Pubblichiamo noi</b> su tutti i canali, ogni mese</li>
           <li>Storie e risposte ai messaggi</li>
-          <li>LinkedIn OCM per partner e B2B</li>
-          <li>Newsletter di OCM News</li>
+          <li class="gh g-ocm">In più per OCM</li>
+          <li>LinkedIn per partner e B2B</li>
+          <li class="gh g-news">In più per OCM News</li>
+          <li>Newsletter della testata</li>
         </ul>
       </div>
     </div>
