@@ -294,3 +294,7 @@ html.ed-pronto .ed-sale .l{color:#F2F1EE}
 @media (max-width:900px){.lr-griglia{grid-template-columns:1fr 1fr}.lr-carte{grid-template-columns:1fr}}
 @media (max-width:760px){.lr-due{grid-template-columns:1fr}.lr-griglia{grid-template-columns:1fr}}
 .lr-sotto{margin:64px 0 18px!important;display:block}.lr-online{margin-bottom:10px}
+/* card in presenza: tutto il testo allineato con lo stesso margine (Mattia 29/11) */
+.lr-carta>p,.lr-carta>h4{margin-left:22px!important;margin-right:22px!important}
+.lr-carta>h4{margin-top:0!important;margin-bottom:10px!important}
+.lr-processo{padding-top:0!important}
