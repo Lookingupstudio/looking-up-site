@@ -1,0 +1,47 @@
+/* About secondo il brief di Emi (29/11): narrazione editoriale, sezioni con composizioni diverse */
+body.ab .hero{min-height:min(72vh,680px)}
+body.ab .hero h1{font-size:clamp(64px,min(10vw,14vh),150px)!important}
+body.ab .sez h2{margin-bottom:22px}
+body.ab .ab-testo p:not(.occhiello):not(.lead),body.ab .ab-colonna p:not(.lead){margin-top:14px;font-size:16px;line-height:1.65;color:#D5D5D0}
+body.ab .lead{color:#F2F1EE!important}
+/* 01 pratica: testo e foto affiancati */
+.ab-due{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(28px,4vw,64px);align-items:center}
+.ab-foto{margin:0;border-radius:18px;overflow:hidden}
+.ab-foto img{width:100%;height:100%;object-fit:cover;display:block}
+.ab-foto.alta{aspect-ratio:4/5}
+/* 02 approccio: più contemplativo, senza pannello, colonna stretta */
+body.ab .ab-approccio>.wrap{background:transparent!important;border:0!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important;padding-top:clamp(60px,10vh,120px)!important;padding-bottom:clamp(60px,10vh,120px)!important}
+body.ab .ab-approccio h2{font-size:clamp(34px,4vw,60px)!important;max-width:760px}
+.ab-colonna{max-width:680px}
+.ab-colonna .lead{font-size:20px!important;line-height:1.5!important}
+.ab-dettagli{display:grid;grid-template-columns:1.2fr .8fr;gap:14px;margin-top:44px;max-width:900px}
+.ab-dettagli figure{margin:0;border-radius:16px;overflow:hidden;aspect-ratio:4/3}
+.ab-dettagli figure:last-child{aspect-ratio:3/4;margin-top:60px}
+.ab-dettagli img{width:100%;height:100%;object-fit:cover;display:block}
+/* 03 founder: asimmetrica */
+.ab-asim{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(28px,5vw,80px);align-items:start}
+.ab-ritratti{position:relative;padding-bottom:70px}
+.ab-ritratti figure{margin:0;border-radius:18px;overflow:hidden}
+.ab-ritratto{aspect-ratio:3/4}
+.ab-piccola{position:absolute;right:-18px;bottom:0;width:46%;aspect-ratio:1;box-shadow:0 18px 40px rgba(0,0,0,.35);border:4px solid #202326}
+.ab-ritratti img{width:100%;height:100%;object-fit:cover;display:block}
+/* 04 percorso: archivistico */
+.ab-sotto{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:#a9aca8;font-weight:500;margin:38px 0 6px}
+.ab-lista{list-style:none;margin:0;padding:0}
+.ab-lista li{display:grid;grid-template-columns:130px minmax(0,1fr);gap:4px 24px;padding:18px 0;border-top:1px solid rgba(213,213,208,.12)}
+.ab-anno{font-size:14px;color:#E1B3D8;padding-top:3px}
+.ab-lista b{display:block;font-weight:500;font-size:18px;line-height:1.35;color:#F2F1EE}
+.ab-ente{display:block;font-size:14px;color:#a9aca8;margin-top:4px}
+.ab-lista p{margin:8px 0 0;font-size:15px;line-height:1.55;color:#D5D5D0;max-width:720px}
+/* 05 contesti: griglia di nomi, pausa visiva senza pannello */
+body.ab .ab-contesti>.wrap{background:transparent!important;border:0!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
+.ab-nomi{list-style:none;margin:10px 0 0;padding:0;display:grid;grid-template-columns:repeat(5,1fr);border-top:1px solid rgba(213,213,208,.14);border-left:1px solid rgba(213,213,208,.14)}
+.ab-nomi li{display:flex;align-items:center;justify-content:center;text-align:center;min-height:120px;padding:18px;border-right:1px solid rgba(213,213,208,.14);border-bottom:1px solid rgba(213,213,208,.14);font-size:15px;line-height:1.35;color:#D5D5D0;transition:background .4s,color .4s}
+.ab-nomi li:hover{background:rgba(225,179,216,.06);color:#F2F1EE}
+/* 07 continua */
+.ab-vai{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:6px}
+.ab-vai a{display:flex;justify-content:space-between;align-items:center;padding:20px 22px;border-radius:16px;border:1px solid rgba(213,213,208,.14);color:#F2F1EE;text-decoration:none;font-size:17px;transition:border-color .4s,background .4s}
+.ab-vai a:hover{border-color:rgba(225,179,216,.4);background:rgba(225,179,216,.06)}
+.ab-vai i{font-style:normal;color:#E1B3D8;transition:transform .4s}.ab-vai a:hover i{transform:translateX(4px)}
+@media (max-width:900px){.ab-nomi{grid-template-columns:repeat(2,1fr)}.ab-vai{grid-template-columns:1fr 1fr}}
+@media (max-width:760px){.ab-due,.ab-asim{grid-template-columns:1fr}.ab-dettagli{grid-template-columns:1fr 1fr}.ab-lista li{grid-template-columns:1fr}.ab-piccola{right:8px}.ab-vai{grid-template-columns:1fr}}

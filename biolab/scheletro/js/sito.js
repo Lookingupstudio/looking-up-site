@@ -12,7 +12,7 @@
     '<div class="bozza-barra">Site skeleton from Emi\'s brief · structure for review · photos are placeholders · lilac notes and example entries to write with Emi</div>');
 
   /* header */
-  const voci = [['education', 'Education', 'education.html'], ['research', 'Research', 'research.html'], ['projects', 'Projects', 'projects.html'], ['about', 'About', 'about.html'], ['contact', 'Contact', 'contact.html']];
+  const voci = [['education', 'Learning', 'education.html'], ['research', 'Research', 'research.html'], ['projects', 'Projects', 'projects.html'], ['about', 'About', 'about.html'], ['contact', 'Contact', 'contact.html']];
   const prossimo = prossimoWorkshop();
   $('.bozza-barra').insertAdjacentHTML('afterend', `
   <header class="testa"><div class="wrap">
