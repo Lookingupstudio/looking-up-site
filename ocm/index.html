@@ -148,6 +148,11 @@ h3{font-size:22px;font-weight:700;letter-spacing:.12em;text-transform:uppercase}
 .part .mascot{height:70%;right:6vw}
 .p-both .mascot{height:auto;width:min(38vw,560px);bottom:auto;top:38%;right:4vw}
 ul.clean li.gh{font-size:12px;font-weight:700;letter-spacing:.26em;text-transform:uppercase;color:var(--oro);border-bottom:0;padding:18px 0 2px}
+ul.ck li{display:flex;gap:12px;align-items:baseline}
+ul.ck li::before{content:'✓';color:var(--oro);font-weight:700;flex:none;width:16px}
+ul.ck li.no{color:var(--muto);opacity:.55}
+ul.ck li.no::before{content:'–';color:var(--muto)}
+ul.ck li.gh{display:block}ul.ck li.gh::before{content:none}
 ul.clean li.gh.g-ocm{color:#ff4a5c}
 @media (max-width:860px){.part{min-height:auto;flex-direction:column}.part .wrap{padding-right:0}.part .mascot{position:static;display:block;width:55%;max-width:240px;height:auto!important;margin:30px auto 0}}
 </style>
@@ -303,18 +308,27 @@ ul.clean li.gh.g-ocm{color:#ff4a5c}
       <div class="pk hi">
         <h3>Gestione OCM e OCM News</h3>
         <div class="price"><span data-a>5.000</span> € <small>al mese</small></div>
-        <ul class="clean">
-          <li>Contenuti per i social di OCM</li>
+        <ul class="clean ck">
+          <li class="gh">Incluso</li>
+          <li>Contenuti video e grafiche per i social di OCM</li>
           <li>Contenuti per i social di OCM News</li>
-          <li>Pubblicazione su tutti i canali</li>
-          <li>Aggiornamenti del sito OCM</li>
-          <li>Articoli di OCM News online e su Google</li>
-          <li>Campagne Meta</li>
-          <li>Piano editoriale e report mensile</li>
+          <li>Pubblicazione su Instagram, Facebook, LinkedIn, TikTok e YouTube</li>
+          <li>Apertura e grafica dei canali TikTok e YouTube</li>
+          <li>Profilo OCM News: linea grafica e primi post</li>
+          <li>Aggiornamenti del sito OCM: partner, brand e clienti B2B</li>
+          <li>Pubblicazione degli articoli di OCM News</li>
+          <li>OCM News su Google: Search Console e indicizzazione</li>
+          <li>Campagne Meta su Facebook e Instagram</li>
+          <li>Piano editoriale mensile</li>
+          <li>Report mensile dei risultati</li>
+          <li>Un referente dedicato</li>
+          <li class="gh">Su preventivo, a parte</li>
+          <li class="no">Lavorazioni straordinarie o nuove pagine del sito</li>
+          <li class="no">Riprese video dal vivo, a Monaco o in altre location</li>
         </ul>
       </div>
     </div>
-    <p style="margin-top:22px;font-size:14px;max-width:620px">Budget delle campagne Meta a parte, concordato insieme. Riprese a Monaco ed eventi speciali su preventivo. Impegno minimo di 3 mesi.</p>
+    <p style="margin-top:22px;font-size:14px;max-width:620px">Impegno minimo di 3 mesi.</p>
   </div>
 </section>
 
