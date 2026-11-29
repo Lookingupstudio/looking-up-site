@@ -58,3 +58,20 @@ body.pg .esperienze-emi p{margin-top:8px!important;font-size:15px!important;colo
 body.pg .esperienze-emi .anno{font-size:14px;color:#E1B3D8}
 body.pg .visione-emi .lead{font-size:20px!important;color:#F2F1EE}
 @media (max-width:760px){body.pg .esperienze-emi li{grid-template-columns:1fr}}
+/* About: tre dimensioni come porte, bio lunga apribile (27/11) */
+body.pg .dimensioni-emi a{display:block;padding:22px;border-radius:16px;border:1px solid rgba(213,213,208,.12);background:rgba(32,35,38,.3);color:inherit;text-decoration:none;transition:border-color .4s,background .4s}
+body.pg .dimensioni-emi a:hover{border-color:rgba(225,179,216,.35);background:rgba(32,35,38,.5)}
+body.pg .dimensioni-emi h3{font-size:20px;font-weight:500;color:#F2F1EE;margin-bottom:10px}
+body.pg .dimensioni-emi .vai{display:inline-block;margin-top:14px;font-size:14px;color:#E1B3D8}
+body.pg .bio-lunga{margin-top:18px}
+body.pg .bio-lunga summary{cursor:pointer;list-style:none;display:inline-flex;align-items:center;gap:8px;font-size:15px;color:#E1B3D8;padding:10px 16px;border:1px solid rgba(225,179,216,.3);border-radius:999px;transition:background .3s}
+body.pg .bio-lunga summary::-webkit-details-marker{display:none}
+body.pg .bio-lunga summary::after{content:"+";font-size:16px;transition:transform .3s}
+body.pg .bio-lunga[open] summary::after{transform:rotate(45deg)}
+body.pg .bio-lunga summary:hover{background:rgba(225,179,216,.08)}
+/* 29/11 (Mattia): niente testo sopra le foto. Titolo e frase su fondo pulito, la foto sotto, a parte e incorniciata */
+body.pg .hero{min-height:auto!important;display:block!important;padding-top:clamp(120px,18vh,190px)!important;padding-bottom:clamp(30px,5vh,60px)!important}
+body.pg .hero .hero-foto{display:block!important;margin-top:clamp(32px,5vh,56px);border-radius:20px;overflow:hidden;aspect-ratio:21/9;position:relative}
+body.pg .hero .hero-foto img{width:100%;height:100%;object-fit:cover;display:block;transform:scale(calc(1.06 - var(--hz,0)*.06));transition:transform .2s linear}
+body.pg .hero .lead{text-shadow:none!important}
+@media (max-width:760px){body.pg .hero .hero-foto{aspect-ratio:4/3}}

@@ -298,3 +298,12 @@ html.ed-pronto .ed-sale .l{color:#F2F1EE}
 .lr-carta>p,.lr-carta>h4{margin-left:22px!important;margin-right:22px!important}
 .lr-carta>h4{margin-top:0!important;margin-bottom:10px!important}
 .lr-processo{padding-top:0!important}
+
+/* 29/11 (Mattia): niente testo sopra le foto/video. Apertura: titolo su fondo pulito, video sotto incorniciato */
+.ed-sfondo-solo .ed-sfondo-video,.ed-sfondo-solo .velo{display:none!important}
+.ed-hero{height:auto!important;min-height:0!important;display:block!important;padding:clamp(120px,18vh,190px) clamp(16px,6vw,96px) clamp(30px,5vh,60px)!important}
+.ed-hero-testo{padding:0!important}
+.ed-hero .ed-velo,.ed-hero .ed-scorri{display:none}
+.ed-hero-cornice{margin-top:clamp(32px,5vh,56px);border-radius:20px;overflow:hidden;aspect-ratio:21/9}
+.ed-hero-cornice video{width:100%;height:100%;object-fit:cover;display:block}
+@media (max-width:760px){.ed-hero-cornice{aspect-ratio:4/3}}
