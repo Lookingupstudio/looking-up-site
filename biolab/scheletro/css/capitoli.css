@@ -13,7 +13,7 @@ html body.pg .muto,html body.pg .piccolo,html body .ab-ente,html body .lr-ente,h
 html body .ab-ente,html body .lr-ente{font-size:15px!important;color:#b4b8b4!important}
 html body .ab-anno{font-size:15px!important}
 html body .lr-tipo,html body .lr-luogo{font-size:13px!important;letter-spacing:.06em!important}
-html body .ab-testo p:not(.occhiello):not(.lead),html body .ab-colonna p:not(.lead),html body .lr-due p:not(.ed-kicker):not(.lr-lead),html body .lr-intro p:not(.lr-lead){font-size:17px!important;line-height:1.7!important;color:#d9dbd7!important}
+html body .lr-due p:not(.ed-kicker):not(.lr-lead),html body .lr-intro p:not(.lr-lead){font-size:17px!important;line-height:1.7!important;color:#d9dbd7!important}
 html body .lead,html body .lr-lead{font-size:clamp(19px,1.5vw,22px)!important;line-height:1.55!important}
 html body.pg .sez p{font-size:17px;line-height:1.65}
 html body .ed-notifica-riga{font-size:15px!important;color:#d0d2ce!important}

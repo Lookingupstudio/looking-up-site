@@ -45,3 +45,20 @@ body.ab .ab-contesti>.wrap{background:transparent!important;border:0!important;-
 .ab-vai i{font-style:normal;color:#E1B3D8;transition:transform .4s}.ab-vai a:hover i{transform:translateX(4px)}
 @media (max-width:900px){.ab-nomi{grid-template-columns:repeat(2,1fr)}.ab-vai{grid-template-columns:1fr 1fr}}
 @media (max-width:760px){.ab-due,.ab-asim{grid-template-columns:1fr}.ab-dettagli{grid-template-columns:1fr 1fr}.ab-lista li{grid-template-columns:1fr}.ab-piccola{right:8px}.ab-vai{grid-template-columns:1fr}}
+/* === 29/11 sera (Emi): Practice, Approach e Founder più leggeri e raffinati, come Background & Experience ===
+   - niente pannelli pesanti: le sezioni respirano sul fondo, separate da una linea sottile
+   - prima frase come "citazione" grande e leggera, poi testo più piccolo e chiaro in una colonna stretta
+   - pesi leggeri (Figtree 300/350), interlinea ampia, più spazio tra i paragrafi */
+body.ab .ab-pratica>.wrap,body.ab .ab-founder>.wrap{background:transparent!important;border:0!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important;border-top:1px solid rgba(213,213,208,.14)!important;border-radius:0!important;padding-top:clamp(56px,9vh,110px)!important;padding-bottom:clamp(40px,7vh,90px)!important}
+body.ab .ab-approccio>.wrap{border-top:1px solid rgba(213,213,208,.14)!important;border-radius:0!important}
+body.ab .ab-pratica h2,body.ab .ab-approccio h2,body.ab .ab-founder h2{font-weight:300!important;letter-spacing:-.025em;font-size:clamp(38px,4vw,62px)!important;line-height:1.05;margin-bottom:28px!important}
+body.ab .ab-pratica .lead,body.ab .ab-approccio .lead,body.ab .ab-founder .lead{font-weight:300!important;font-size:clamp(22px,1.9vw,29px)!important;line-height:1.42!important;letter-spacing:-.01em;color:#F2F1EE!important;max-width:30em;margin:0 0 30px!important}
+body.ab .ab-testo p:not(.occhiello):not(.lead),body.ab .ab-colonna p:not(.lead){font-weight:350!important;font-size:16px!important;line-height:1.8!important;color:#c9ccc8!important;max-width:60ch;margin-top:18px!important}
+/* Approach: colonna centrata, contemplativa, con la frase chiave in rosa leggero */
+body.ab .ab-approccio .wrap>p.occhiello,body.ab .ab-approccio h2{text-align:left}
+body.ab .ab-colonna{margin-left:clamp(0px,8vw,140px)}
+body.ab .ab-colonna .lead{border-left:1px solid rgba(225,179,216,.55);padding-left:24px}
+/* Founder: nome leggero, bio in due colonne su schermi larghi per non fare un muro di testo */
+@media (min-width:1100px){body.ab .ab-founder .ab-testo .ab-bio{columns:2;column-gap:44px}body.ab .ab-founder .ab-testo .ab-bio p{break-inside:avoid;margin-top:0!important;margin-bottom:18px}}
+@media (max-width:760px){body.ab .ab-colonna{margin-left:0}body.ab .ab-testo p:not(.occhiello):not(.lead),body.ab .ab-colonna p:not(.lead){font-size:16px!important;line-height:1.75!important}}
+@media (max-width:760px){body.ab .ab-pratica .lead,body.ab .ab-approccio .lead,body.ab .ab-founder .lead{font-size:21px!important}body.ab .ab-colonna .lead{padding-left:16px}}
