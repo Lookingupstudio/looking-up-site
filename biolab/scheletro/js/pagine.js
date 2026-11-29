@@ -21,5 +21,7 @@
     if(el.classList.contains('percorso')){[].forEach.call(el.children,function(t,i){setTimeout(function(){t.classList.add('su');},250+i*600);});}else el.classList.add('visto');});},{threshold:.12});
   function osserva(){document.querySelectorAll('main .sez>.wrap').forEach(function(w){if(!w.classList.contains('pg-entra')){w.classList.add('pg-entra');if(ridotto)w.classList.add('visto');else io.observe(w);}});
     document.querySelectorAll('main .percorso').forEach(function(p){if(ridotto)[].forEach.call(p.children,function(t){t.classList.add('su');});else io.observe(p);});}
+  /* Research: i fili del cerchio del metodo si disegnano quando entra nello schermo */
+  var rc=document.querySelector('.rs-cerchio');if(rc){var rio=new IntersectionObserver(function(es){if(es[0].isIntersecting){rc.classList.add('su');rio.disconnect();}},{threshold:.3});rio.observe(rc);}
   if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',function(){setTimeout(osserva,50);});else setTimeout(osserva,50);
 })();
