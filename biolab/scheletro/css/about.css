@@ -62,3 +62,5 @@ body.ab .ab-colonna .lead{border-left:1px solid rgba(225,179,216,.55);padding-le
 @media (min-width:1100px){body.ab .ab-founder .ab-testo .ab-bio{columns:2;column-gap:44px}body.ab .ab-founder .ab-testo .ab-bio p{break-inside:avoid;margin-top:0!important;margin-bottom:18px}}
 @media (max-width:760px){body.ab .ab-colonna{margin-left:0}body.ab .ab-testo p:not(.occhiello):not(.lead),body.ab .ab-colonna p:not(.lead){font-size:16px!important;line-height:1.75!important}}
 @media (max-width:760px){body.ab .ab-pratica .lead,body.ab .ab-approccio .lead,body.ab .ab-founder .lead{font-size:21px!important}body.ab .ab-colonna .lead{padding-left:16px}}
+/* testi giustificati (Mattia 29/11), con sillabazione per evitare buchi tra le parole */
+body.ab .ab-testo p:not(.occhiello),body.ab .ab-colonna p,body.ab .ab-lista p{text-align:justify;hyphens:auto;-webkit-hyphens:auto}
