@@ -1,0 +1,20 @@
+/* Capitoli e leggibilità (Mattia 29/11): niente numeri 01/02/03; ogni capitolo è preceduto da un piccolo filo
+   ondulato rosa che si disegna quando arrivi alla sezione e poi ondeggia piano. Testi piccoli più grandi e più chiari. */
+:root{--filo:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='10' viewBox='0 0 24 10'%3E%3Cpath d='M0 5 Q6 0 12 5 T24 5' fill='none' stroke='%23E1B3D8' stroke-width='1.4' stroke-linecap='round'/%3E%3C/svg%3E")}
+html body .sez .occhiello,html body .ed-intesta .ed-kicker,html body .ed-vetro>div>.ed-kicker,html body .ed-vetro>.ed-kicker,html body .ab-testo>.occhiello{
+  display:inline-flex!important;align-items:center;gap:14px;font-size:14px!important;letter-spacing:.1em!important;font-weight:500!important;color:#E1B3D8!important;margin-bottom:18px!important}
+html body .sez .occhiello::before,html body .ed-intesta .ed-kicker::before,html body .ed-vetro>div>.ed-kicker::before,html body .ed-vetro>.ed-kicker::before{
+  content:"";display:inline-block;height:10px;width:0;background:var(--filo) repeat-x 0 50%/24px 10px;transition:width 1.1s cubic-bezier(.2,.7,.2,1) .2s;animation:filoScorre 2.4s linear infinite}
+html body .visto .occhiello::before,html body .visto .ed-kicker::before,html body .visto.ed-intesta .ed-kicker::before,html body .ed-vetro.visto .ed-kicker::before{width:52px}
+@keyframes filoScorre{to{background-position:24px 50%}}
+@media (prefers-reduced-motion:reduce){html body .sez .occhiello::before,html body .ed-kicker::before{width:52px!important;animation:none;transition:none}}
+/* leggibilità: testi secondari più grandi e più chiari */
+html body.pg .muto,html body.pg .piccolo,html body .ab-ente,html body .lr-ente,html body .ed-nota,html body .ab-lista p,html body .lr-carta>p:last-child,html body .lr-griglia p:not(.lr-tipo):not(.lr-ente){font-size:16px!important;line-height:1.6!important;color:#c6c9c5!important}
+html body .ab-ente,html body .lr-ente{font-size:15px!important;color:#b4b8b4!important}
+html body .ab-anno{font-size:15px!important}
+html body .lr-tipo,html body .lr-luogo{font-size:13px!important;letter-spacing:.06em!important}
+html body .ab-testo p:not(.occhiello):not(.lead),html body .ab-colonna p:not(.lead),html body .lr-due p:not(.ed-kicker):not(.lr-lead),html body .lr-intro p:not(.lr-lead){font-size:17px!important;line-height:1.7!important;color:#d9dbd7!important}
+html body .lead,html body .lr-lead{font-size:clamp(19px,1.5vw,22px)!important;line-height:1.55!important}
+html body.pg .sez p{font-size:17px;line-height:1.65}
+html body .ed-notifica-riga{font-size:15px!important;color:#d0d2ce!important}
+html body .piede p,html body .piede a{font-size:15px}
