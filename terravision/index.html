@@ -49,6 +49,13 @@ p{font-size:18px;max-width:620px}
 .strip::-webkit-scrollbar{display:none}
 .sdots{display:flex;gap:8px;margin-top:4px}.sdots i{width:8px;height:8px;border-radius:50%;background:rgba(255,255,255,.3);transition:background .3s,width .3s}.sdots i.on{background:var(--oro);width:22px;border-radius:4px}
 .crema .sdots i{background:rgba(179,22,29,.25)}.crema .sdots i.on{background:var(--rosso)}
+.sdots i{cursor:pointer;padding:0}
+.swrap{position:relative}
+.strip{cursor:grab;user-select:none;-webkit-user-select:none}.strip.drag{cursor:grabbing;scroll-snap-type:none}.strip img{-webkit-user-drag:none;pointer-events:none}
+.sarr{position:absolute;top:calc(50% - 30px);width:52px;height:52px;border-radius:50%;border:0;background:rgba(255,255,255,.92);color:#B3161D;font:700 40px/1 Poppins,sans-serif;padding-bottom:6px;display:grid;place-items:center;cursor:pointer;box-shadow:0 8px 24px rgba(0,0,0,.3);z-index:3;transition:opacity .3s,transform .2s}
+.sarr:hover{transform:scale(1.08)}.sarr.prev{left:-18px}.sarr.next{right:-18px}.sarr[disabled]{opacity:0;pointer-events:none}
+.strip.q~.sarr{top:calc(50% - 26px);width:44px;height:44px;font-size:20px}
+@media (max-width:860px){.sarr{display:none}}
 .sl{position:relative;flex:0 0 auto;scroll-snap-align:start}
 .sl .ptag{position:absolute;display:flex;align-items:center;gap:8px;background:rgba(20,20,20,.82);color:#fff;font:600 13px -apple-system,Helvetica,Arial,sans-serif;padding:8px 12px;border-radius:8px;white-space:nowrap}
 .sl .ptag:before{content:"";position:absolute;left:18px;top:-6px;border:6px solid transparent;border-top:0;border-bottom-color:rgba(20,20,20,.82)}
@@ -287,7 +294,7 @@ p{font-size:18px;max-width:620px}
       <div class="card"><b>Prodotti e promo</b><p>Quali mezzi e accessori spingere a Natale, con prezzi convenienti o altre attività promo.</p></div>
       <div class="card"><b>Promo sul sito</b><p>Aggiornate prima del 14 dicembre, coordinate con i social.</p></div>
       <div class="card"><b>Orari delle feste</b><p>Per il post del 22 dicembre.</p></div>
-      <div class="card"><b>Budget</b><p>Ok alla sponsorizzata dal 14 al 24 dicembre.</p></div>
+      <div class="card"><b>Budget</b><p>Conferma del budget per la sponsorizzata dal 14 al 24 dicembre.</p></div>
     </div>
   </div>
   <span class="num">09</span>
@@ -301,21 +308,28 @@ p{font-size:18px;max-width:620px}
   var io=new IntersectionObserver(function(e){e.forEach(function(en){if(en.isIntersecting){var i=s.indexOf(en.target);dots.forEach(function(a,k){a.classList.toggle('on',k===i)});}})},{threshold:.5});
   s.forEach(function(x){io.observe(x)});
   document.querySelectorAll('video').forEach(function(v){v.muted=true;var p=v.play();if(p&&p.catch)p.catch(function(){});});
-  /* carosello che scorre da solo, si ferma se lo tocchi */
+  /* slider: frecce, trascinamento col mouse, puntini cliccabili, scorre da solo e si ferma quando ci interagisci */
   document.querySelectorAll('.strip').forEach(function(st){
-    var d=st.nextElementSibling;if(!d||!d.classList.contains('sdots'))return;
-    var n=st.children.length;for(var i=0;i<n;i++)d.appendChild(document.createElement('i'));
-    function up(){var w=st.children[0].getBoundingClientRect().width+16,k=Math.round(st.scrollLeft/w);if(st.scrollLeft+st.clientWidth>=st.scrollWidth-4)k=n-1;[].forEach.call(d.children,function(x,j){x.classList.toggle('on',j===k)});}
-    st.addEventListener('scroll',up,{passive:true});up();
-  });
-  document.querySelectorAll('.strip.auto').forEach(function(st){
-    var fermo=false,t;
-    ['pointerdown','wheel','touchstart'].forEach(function(ev){st.addEventListener(ev,function(){fermo=true;clearTimeout(t);t=setTimeout(function(){fermo=false},6000);},{passive:true});});
-    setInterval(function(){
-      if(fermo)return;var w=st.children[0].getBoundingClientRect().width+16;
-      if(st.scrollLeft+st.clientWidth>=st.scrollWidth-4)st.scrollTo({left:0,behavior:'smooth'});
-      else st.scrollBy({left:w,behavior:'smooth'});
-    },2400);
+    var d=st.nextElementSibling,hasDots=d&&d.classList.contains('sdots'),n=st.children.length;
+    var w=document.createElement('div');w.className='swrap';st.parentNode.insertBefore(w,st);w.appendChild(st);
+    var pv=document.createElement('button'),nx=document.createElement('button');pv.className='sarr prev';nx.className='sarr next';pv.innerHTML='&#8249;';nx.innerHTML='&#8250;';pv.setAttribute('aria-label','Slide precedente');nx.setAttribute('aria-label','Slide successiva');w.appendChild(pv);w.appendChild(nx);
+    function step(){return st.children[0].getBoundingClientRect().width+16}
+    function idx(){var k=Math.round(st.scrollLeft/step());if(st.scrollLeft+st.clientWidth>=st.scrollWidth-4)k=n-1;return k}
+    function go(k){k=Math.max(0,Math.min(n-1,k));st.scrollTo({left:Math.min(k*step(),st.scrollWidth-st.clientWidth),behavior:'smooth'})}
+    if(hasDots)for(var i=0;i<n;i++){(function(i){var b=document.createElement('i');b.addEventListener('click',function(){pausa();go(i)});d.appendChild(b)})(i)}
+    function up(){var k=idx();if(hasDots)[].forEach.call(d.children,function(x,j){x.classList.toggle('on',j===k)});pv.disabled=st.scrollLeft<4;nx.disabled=st.scrollLeft+st.clientWidth>=st.scrollWidth-4}
+    st.addEventListener('scroll',up,{passive:true});addEventListener('resize',up);up();
+    var fermo=false,t;function pausa(){fermo=true;clearTimeout(t);t=setTimeout(function(){fermo=false},8000)}
+    pv.addEventListener('click',function(){pausa();go(idx()-1)});nx.addEventListener('click',function(){pausa();go(idx()+1)});
+    w.addEventListener('mouseenter',function(){fermo=true;clearTimeout(t)});w.addEventListener('mouseleave',function(){pausa()});
+    st.addEventListener('touchstart',pausa,{passive:true});st.addEventListener('wheel',pausa,{passive:true});
+    /* trascinamento col mouse */
+    var giu=false,x0=0,s0=0,mosso=false;
+    st.addEventListener('pointerdown',function(e){if(e.pointerType!=='mouse')return;e.preventDefault();giu=true;mosso=false;x0=e.clientX;s0=st.scrollLeft;st.classList.add('drag');st.setPointerCapture(e.pointerId);pausa()});
+    st.addEventListener('pointermove',function(e){if(!giu)return;var dx=e.clientX-x0;if(Math.abs(dx)>3)mosso=true;st.scrollLeft=s0-dx});
+    function fine(e){if(!giu)return;giu=false;st.classList.remove('drag');var dx=e.clientX-x0,k=Math.round(s0/step());go(Math.abs(dx)>40?k+(dx<0?1:-1):k)}
+    st.addEventListener('pointerup',fine);st.addEventListener('pointercancel',fine);
+    if(st.classList.contains('auto'))setInterval(function(){if(fermo||document.hidden)return;if(idx()>=n-1)go(0);else go(idx()+1)},3200);
   });
 })();
 </script>
