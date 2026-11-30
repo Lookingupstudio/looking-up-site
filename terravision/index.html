@@ -1,0 +1,278 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Dicembre 2026 · Terravision Mobility</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,400;0,600;0,700;1,700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --rosso:#B3161D; --rosso2:#7D0C13; --blu:#253165; --blu2:#1A2350; --oro:#F6D27A;
+  --crema:#FBF7F2; --testo:#F3E3E0; --muto:#E0B9B5; --lime:#A9D25C;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--rosso2);color:var(--testo);font-family:'Poppins',Helvetica,Arial,sans-serif;line-height:1.55;-webkit-font-smoothing:antialiased}
+.slide{min-height:100vh;display:flex;align-items:center;justify-content:center;padding:80px 6vw;position:relative;overflow:hidden}
+.rosso{background:radial-gradient(120% 90% at 50% 0%,#D62A2A 0%,#B3161D 50%,#7D0C13 100%)}
+.blu{background:radial-gradient(120% 90% at 50% 0%,#33438A 0%,#253165 55%,#1A2350 100%);color:#D4DAF2}
+.crema{background:var(--crema);color:#3D4466}
+.notte{background:radial-gradient(90% 70% at 50% 40%,#2A0A0E 0%,#0D0406 75%)}
+.neve::before{content:"";position:absolute;inset:0;pointer-events:none;opacity:.5;
+  background-image:radial-gradient(circle,rgba(255,255,255,.7) 1.5px,transparent 2px),radial-gradient(circle,rgba(255,255,255,.4) 1px,transparent 1.5px);
+  background-size:140px 140px,80px 80px;background-position:20px 30px,60px 70px}
+.wrap{width:100%;max-width:1200px;position:relative}
+.eyebrow{font-size:13px;font-weight:700;letter-spacing:.24em;text-transform:uppercase;color:var(--oro);margin-bottom:18px}
+.crema .eyebrow{color:var(--rosso)}
+h1,h2{font-weight:700;color:#fff;line-height:1.04;letter-spacing:-.01em}
+.crema h2{color:var(--blu2)}
+h1{font-size:clamp(48px,7.5vw,104px)}
+h2{font-size:clamp(34px,4.6vw,62px);margin-bottom:22px}
+.oro{color:var(--oro);font-style:italic}
+.crema .oro{color:var(--rosso)}
+p{font-size:18px;max-width:620px}
+.lead{font-size:clamp(19px,1.8vw,23px);color:#fff;max-width:640px}
+.crema .lead{color:var(--blu2)}
+.chip{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;background:var(--oro);color:var(--blu2);padding:8px 16px;border-radius:99px;margin-bottom:22px}
+.crema .chip{background:var(--rosso);color:#fff}
+.nota{font-size:15px;color:var(--oro);border-left:3px solid var(--oro);padding-left:16px;margin-top:24px;max-width:600px}
+.crema .nota{color:var(--rosso);border-color:var(--rosso)}
+.ex{display:grid;grid-template-columns:minmax(260px,360px) 1fr;gap:72px;align-items:center}
+.ex.rev{grid-template-columns:1fr minmax(260px,360px)}
+.phone{aspect-ratio:9/16;width:100%;border-radius:22px;overflow:hidden;background:#000;box-shadow:0 30px 80px rgba(30,0,5,.55),0 0 0 1px rgba(255,255,255,.15)}
+.phone img,.phone video{width:100%;height:100%;object-fit:cover;display:block}
+.post45{aspect-ratio:4/5;width:100%;border-radius:18px;overflow:hidden;box-shadow:0 30px 80px rgba(30,0,5,.55)}
+.post45 img{width:100%;height:100%;object-fit:cover;display:block}
+.strip{display:flex;gap:16px;overflow-x:auto;padding:8px 2px 18px;scroll-snap-type:x mandatory;margin-top:34px}
+.strip img{height:min(52vh,420px);aspect-ratio:4/5;object-fit:cover;border-radius:14px;scroll-snap-align:start;box-shadow:0 18px 40px rgba(30,0,5,.45);flex:0 0 auto}
+.strip.q img{height:min(30vh,220px);aspect-ratio:1/1}
+.hint{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--muto);margin-top:6px}
+.grid{display:grid;gap:22px}
+.g2{grid-template-columns:minmax(0,1.3fr) minmax(0,1fr)}.g3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.card{background:rgba(255,255,255,.08);border-radius:18px;padding:24px 26px}
+.crema .card{background:#F1E4E1}
+.card b{display:block;font-size:18px;color:var(--oro);margin-bottom:6px}
+.crema .card b{color:var(--rosso)}
+.card p{font-size:15.5px}
+.big{font-size:clamp(70px,10vw,130px);font-weight:700;color:var(--rosso);line-height:1}
+.num{position:absolute;bottom:26px;right:6vw;font-size:12px;letter-spacing:.2em;color:rgba(255,255,255,.5)}
+.crema .num{color:#9A93A8}
+/* mockup Instagram */
+.ig{width:min(380px,92vw);background:#fff;color:#111;border-radius:40px;padding:14px;box-shadow:0 40px 90px rgba(30,0,5,.55),0 0 0 10px #111;font-family:-apple-system,Helvetica,Arial,sans-serif;margin:0 auto}
+.ig-in{border-radius:28px;overflow:hidden;background:#fff}
+.ig-top{display:flex;justify-content:space-between;align-items:center;padding:12px 16px 6px;font-weight:700;font-size:15px}
+.ig-head{display:flex;align-items:center;gap:18px;padding:8px 16px}
+.ig-av{width:84px;height:84px;border-radius:50%;padding:3px;background:conic-gradient(#F6D27A,#B3161D,#F6D27A)}
+.ig-av img{width:100%;height:100%;border-radius:50%;border:3px solid #fff;display:block}
+.ig-st{display:flex;gap:16px;text-align:center;font-size:12px;flex:1;justify-content:space-around}
+.ig-st b{display:block;font-size:16px}
+.ig-bio{padding:4px 16px 10px;font-size:12.5px;line-height:1.4}
+.ig-bio b{font-size:13px}
+.ig-btn{display:flex;gap:6px;padding:0 16px 12px}
+.ig-btn span{flex:1;background:#EFEFEF;border-radius:8px;text-align:center;font-size:12.5px;font-weight:600;padding:7px 0}
+.ig-hl{display:flex;gap:12px;padding:0 16px 12px}
+.ig-hl div{width:54px;height:54px;border-radius:50%;border:2px solid #ddd;display:grid;place-items:center;font-size:9px;font-weight:700;color:#fff;background:#253165}
+.ig-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:2px}
+.ig-grid img{width:100%;aspect-ratio:4/5;object-fit:cover;display:block}
+.cover-ex{display:grid;grid-template-columns:1fr auto;gap:70px;align-items:center}
+.dots{position:fixed;right:18px;top:50%;transform:translateY(-50%);display:flex;flex-direction:column;gap:10px;z-index:9}
+.dots a{width:8px;height:8px;border-radius:50%;background:rgba(255,255,255,.35);display:block}
+.dots a.on{background:var(--oro)}
+@media (max-width:860px){
+  .slide{padding:72px 16px;min-height:auto}
+  .ex,.ex.rev,.cover-ex,.g2,.g3{grid-template-columns:minmax(0,1fr)}
+  .ex{gap:34px}
+  .ex.rev .phone{order:-1}
+  .phone,.post45{max-width:320px;margin:0 auto}
+  .dots{display:none}
+}
+</style>
+</head>
+<body>
+<nav class="dots" aria-hidden="true"></nav>
+
+<section class="slide rosso neve" id="s1">
+  <div class="wrap cover-ex">
+    <div>
+      <p class="eyebrow">Terravision Mobility · Contenuti social</p>
+      <h1>Dicembre 2026.<br>Il regalo<br>che si <span class="oro">guida.</span></h1>
+      <p class="lead" style="margin-top:28px">Un mese tutto di Natale: reel, carosello promo, stories dal negozio e una campagna sponsorizzata per raccogliere contatti. Anche il profilo si veste a festa, con il logo di Natale.</p>
+    </div>
+    <div class="ig" aria-label="Anteprima del profilo Instagram a dicembre">
+      <div class="ig-in">
+        <div class="ig-top"><span>terravisionmobilityoutlet</span><span>☰</span></div>
+        <div class="ig-head">
+          <div class="ig-av"><img src="media/logo-natale.png" alt="Logo di Natale di Terravision Mobility"></div>
+          <div class="ig-st"><div><b>80</b>post</div><div><b>1.069</b>follower</div><div><b>1.743</b>seguiti</div></div>
+        </div>
+        <div class="ig-bio"><b>Terravision Mobility</b><br>Scooter, moto, e-bike e minimoto elettriche 🎄<br>Il regalo che si guida: Milano · Genova · Cremona<br><span style="color:#00376B">terravisionmobility.com/shop</span></div>
+        <div class="ig-btn"><span>Segui</span><span>Messaggio</span></div>
+        <div class="ig-hl"><div style="background:#B3161D">NATALE</div><div>MEZZI</div><div>SHOP</div><div>EVENTI</div><div>DOVE</div></div>
+        <div class="ig-grid">
+          <img src="media/carosello-1.jpg" alt=""><img src="media/reel-vendite.jpg" alt=""><img src="media/silence-poster.jpg" alt="">
+          <img src="media/post-22.jpg" alt=""><img src="media/carosello-2.jpg" alt=""><img src="media/recap-2026.jpg" alt="">
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="slide crema" id="s2">
+  <div class="wrap ex">
+    <div class="phone"><video src="media/silence.mp4" poster="media/silence-poster.jpg" autoplay muted loop playsinline preload="auto"></video></div>
+    <div>
+      <span class="chip">1ª settimana · mercoledì 3 dicembre</span>
+      <p class="eyebrow">Reel · Instagram, Facebook, TikTok</p>
+      <h2>Silence S01, la città <span class="oro">senza rumore</span></h2>
+      <p class="lead">Casco nel sottosella, navigatore sul telefono, un caffè al volo. E nessun rumore. Silence S01 è lo scooter elettrico pensato per chi si muove in città tutti i giorni: parti, parcheggi, riparti. E sotto l’albero fa la sua figura.</p>
+      <p class="nota">Video già montato, esce così com’è.</p>
+    </div>
+  </div>
+  <span class="num">01</span>
+</section>
+
+<section class="slide rosso neve" id="s3">
+  <div class="wrap ex">
+    <div class="phone"><img src="media/reel-vendite.jpg" alt="Copertina del reel: Cosa regaleresti a Natale?"></div>
+    <div>
+      <span class="chip">2ª settimana · mercoledì 10 dicembre</span>
+      <p class="eyebrow">Reel · girato in negozio</p>
+      <h2>“Cosa regaleresti <span class="oro">a Natale?”</span></h2>
+      <p class="lead">Montaggio, testi, musica e chiusura con il video di Terravision Mobility li facciamo noi.</p>
+      <p style="margin-top:22px">Il reel lo girano gli addetti alle vendite in negozio: ognuno sceglie il regalo che farebbe e lo mostra. Le indicazioni per le riprese le ricevono direttamente i ragazzi, in coordinamento con Mattia.</p>
+      <p class="nota">Le clip si condividono tramite Drive.</p>
+    </div>
+  </div>
+  <span class="num">02</span>
+</section>
+
+<section class="slide rosso neve" id="s4">
+  <div class="wrap">
+    <span class="chip">3ª settimana · lunedì 14 dicembre</span>
+    <h2>Carosello: <span class="oro">la promo di Natale</span></h2>
+    <p class="lead">“Quest’anno sotto l’albero mettici qualcosa che si guida.” I mezzi e gli accessori dello shop, ognuno con il suo cartellino prezzo.</p>
+    <div class="strip">
+      <img src="media/carosello-1.jpg" alt="Copertina: Il regalo che si guida">
+      <img src="media/carosello-2.jpg" alt="Silence S01 a 3.811 euro">
+      <img src="media/carosello-3.jpg" alt="Talaria Sting a 5.621 euro">
+      <img src="media/carosello-4.jpg" alt="E-bike Engwe EP-2 Pro a 990 euro">
+      <img src="media/carosello-5.jpg" alt="Aptum Mini 340 euro e Mini Quad 750 euro">
+      <img src="media/carosello-6.jpg" alt="Casco CGM 79 euro e guanti Furygan 53,20 euro">
+    </div>
+    <p class="hint">Scorri le slide →</p>
+    <p class="nota">Sono grafiche indicative, fatte con prodotti e prezzi dello shop online. La cosa migliore è che ci indichiate voi i prodotti da sponsorizzare, con eventuali prezzi convenienti o altre attività promo. Consigliamo di mettere in evidenza la stessa promo anche sul sito, coordinata con i social.</p>
+  </div>
+  <span class="num">03</span>
+</section>
+
+<section class="slide blu neve" id="s5">
+  <div class="wrap ex rev">
+    <div>
+      <span class="chip">Dal 14 al 24 dicembre</span>
+      <p class="eyebrow">Stories · Instagram e Facebook</p>
+      <h2>Gli addetti alle vendite <span class="oro">raccontano le promo</span></h2>
+      <p class="lead">Una o due stories al giorno dal negozio: “Questo è il regalo per chi…”, il prodotto e il prezzo di Natale. Negozio addobbato, pacchi, mezzi con il fiocco.</p>
+      <p style="margin-top:18px">Sticker: link allo shop, sondaggio “Quale regaleresti?”, conto alla rovescia al 24.</p>
+      <p class="nota">La cornice grafica la diamo noi: loro mettono il video.</p>
+    </div>
+    <div class="phone"><img src="media/modello-stories.jpg" alt="Modello di story con etichetta e cartellino prezzo"></div>
+  </div>
+  <span class="num">04</span>
+</section>
+
+<section class="slide crema" id="s6">
+  <div class="wrap">
+    <p class="eyebrow">Sponsorizzata · 14-24 dicembre</p>
+    <h2>Il carosello diventa <span class="oro">contatti</span></h2>
+    <div class="grid g2" style="align-items:start;margin-top:10px">
+      <div>
+        <p class="big">250 €</p>
+        <p style="margin-top:10px">Budget consigliato per gli 11 giorni, a parte rispetto al servizio.</p>
+        <p class="nota">È un’idea: per il periodo scelto consiglio di non scendere sotto i 150 €.</p>
+        <div class="strip q" style="margin-top:22px">
+          <img src="media/ads-1.jpg" alt="Scheda annuncio: copertina"><img src="media/ads-2.jpg" alt="Scheda annuncio: Silence S01"><img src="media/ads-5.jpg" alt="Scheda annuncio: per i più piccoli"><img src="media/ads-6.jpg" alt="Scheda annuncio: sotto l’albero">
+        </div>
+      </div>
+      <div class="grid">
+        <div class="card"><b>Dove</b><p>Nord Italia, intorno ai negozi.</p></div>
+        <div class="card"><b>Come arrivano i contatti</b><p>Modulo dentro l’annuncio, con domande filtro, oppure il modulo del sito. Scegliamo dopo aver visto dove finiscono oggi le richieste del sito e chi le gestisce.</p></div>
+        <div class="card"><b>Il sito</b><p>Aggiornato con le stesse promo, così chi arriva dall’annuncio trova gli stessi prodotti e prezzi.</p></div>
+        <div class="card"><b>Report</b><p>A fine campagna: contatti arrivati, costo per contatto, prodotti più richiesti.</p></div>
+      </div>
+    </div>
+  </div>
+  <span class="num">05</span>
+</section>
+
+<section class="slide rosso neve" id="s7">
+  <div class="wrap ex">
+    <div class="post45"><img src="media/post-22.jpg" alt="Post: Ultimi giorni per il regalo, con gli orari delle feste"></div>
+    <div>
+      <span class="chip">Lunedì 22 dicembre</span>
+      <p class="eyebrow">Post + stories</p>
+      <h2>Ultimi giorni <span class="oro">per il regalo</span></h2>
+      <p class="lead">Gli orari delle feste dei negozi, il conto alla rovescia al 24 e i link ai prodotti dello shop.</p>
+      <p class="nota">Gli orari nella grafica sono provvisori: ci servono quelli veri.</p>
+    </div>
+  </div>
+  <span class="num">06</span>
+</section>
+
+<section class="slide blu neve" id="s8">
+  <div class="wrap ex rev">
+    <div>
+      <span class="chip">Mercoledì 24 dicembre</span>
+      <p class="eyebrow">Story</p>
+      <h2>Buon <span class="oro">Natale</span></h2>
+      <p class="lead">“Grazie a chi quest’anno si è mosso in elettrico con noi.” Una story semplice, nello stile del carosello.</p>
+      <p class="nota">Se i ragazzi mandano una foto del team in negozio, la usiamo al posto dell’albero.</p>
+    </div>
+    <div class="phone"><img src="media/story-24.jpg" alt="Story di auguri con albero di Natale"></div>
+  </div>
+  <span class="num">07</span>
+</section>
+
+<section class="slide notte neve" id="s9">
+  <div class="wrap ex">
+    <div class="phone"><img src="media/recap-2026.jpg" alt="Copertina: 2026 il trailer"></div>
+    <div>
+      <span class="chip">Lunedì 29 dicembre</span>
+      <p class="eyebrow">Reel · Instagram, Facebook, TikTok</p>
+      <h2>Il 2026 in un minuto, <span class="oro">come un trailer</span></h2>
+      <p class="lead">Musica che sale, tagli veloci, scritte grandi: le fiere, i mezzi nuovi, i negozi, i ragazzi e i clienti. Chiude con “2027” e il video finale di Terravision Mobility.</p>
+      <p class="nota">Montato con il materiale già girato e con le clip di dicembre.</p>
+    </div>
+  </div>
+  <span class="num">08</span>
+</section>
+
+<section class="slide crema" id="s10">
+  <div class="wrap">
+    <p class="eyebrow">Per partire</p>
+    <h2>Cosa ci serve <span class="oro">da voi</span></h2>
+    <div class="grid g3" style="margin-top:20px">
+      <div class="card"><b>Prodotti e promo</b><p>Quali mezzi e accessori spingere a Natale, con prezzi convenienti o altre attività promo.</p></div>
+      <div class="card"><b>Addetti alle vendite</b><p>Chi gira il reel e le stories. Le indicazioni arrivano da Mattia, le clip su Drive.</p></div>
+      <div class="card"><b>Contatti dal sito</b><p>Dove arrivano oggi le richieste del modulo e chi le gestisce.</p></div>
+      <div class="card"><b>Promo sul sito</b><p>Aggiornate prima del 14 dicembre, coordinate con i social.</p></div>
+      <div class="card"><b>Orari delle feste</b><p>Per il post del 22 dicembre.</p></div>
+      <div class="card"><b>Budget</b><p>Ok alla sponsorizzata dal 14 al 24 dicembre.</p></div>
+    </div>
+  </div>
+  <span class="num">09</span>
+</section>
+
+<script>
+(function(){
+  var s=[].slice.call(document.querySelectorAll('.slide')),d=document.querySelector('.dots');
+  s.forEach(function(x){var a=document.createElement('a');a.href='#'+x.id;d.appendChild(a);});
+  var dots=[].slice.call(d.children);
+  var io=new IntersectionObserver(function(e){e.forEach(function(en){if(en.isIntersecting){var i=s.indexOf(en.target);dots.forEach(function(a,k){a.classList.toggle('on',k===i)});}})},{threshold:.5});
+  s.forEach(function(x){io.observe(x)});
+  document.querySelectorAll('video').forEach(function(v){v.muted=true;var p=v.play();if(p&&p.catch)p.catch(function(){});});
+})();
+</script>
+</body>
+</html>
