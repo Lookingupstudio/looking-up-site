@@ -17,6 +17,12 @@ window.EMI = {
     {
       slug: 'algi-yarn-live',
       titolo: 'Algi Yarn',
+      /* Learning (brief di Emi 12/12): titolo completo, pagina dedicata, foto e testo per quando diventa "past" */
+      titoloLearning: 'Algae-Based Biomaterials: Making Alginate Yarn',
+      pagina: 'workshop-algi-yarn.html',
+      ora: '6:30 to 8:00 PM CET',
+      fotoPassato: 'img/education/prossimo-algi-yarn.jpg',
+      descrizionePassato: 'A live online session on Google Meet: from an alginate mixture to a continuous, flexible algae-based yarn.',
       sottotitolo: 'Make a continuous algae-based yarn, live with Emi.',
       formato: 'Online · live',
       data: '2026-12-05',

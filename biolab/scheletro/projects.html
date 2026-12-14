@@ -4,8 +4,8 @@
 <meta property="og:title" content="Projects · Emi BioLab"><meta property="og:description" content="Independent projects, collaborations, installations and material applications by Emi BioLab."><meta property="og:image" content="../img/filato-ciotola-blu.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter+Tight:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&family=IBM+Plex+Mono:wght@400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css?v=d8"><link rel="stylesheet" href="css/tema-test3.css?v=d8"><link rel="stylesheet" href="css/palette.css?v=d8"><link rel="stylesheet" href="css/transizioni.css?v=d8"><script src="js/transizioni.js?v=d8" defer></script><link rel="stylesheet" href="css/menu-mobile.css?v=d8"><link href="https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..700;1,400&display=swap" rel="stylesheet"><link rel="stylesheet" href="css/font-figtree.css?v=d8"><link rel="stylesheet" href="css/pagine.css?v=d8"><link rel="stylesheet" href="css/modo-chiaro.css?v=d8"><script src="js/modo-chiaro.js?v=d8"></script>
-<link rel="stylesheet" href="css/about.css?v=d8"><link rel="stylesheet" href="css/research.css?v=d8"><link rel="stylesheet" href="css/projects.css?v=d8"><link rel="stylesheet" href="css/capitoli.css?v=d8">
+<link rel="stylesheet" href="css/style.css?v=d9"><link rel="stylesheet" href="css/tema-test3.css?v=d9"><link rel="stylesheet" href="css/palette.css?v=d9"><link rel="stylesheet" href="css/transizioni.css?v=d9"><script src="js/transizioni.js?v=d9" defer></script><link rel="stylesheet" href="css/menu-mobile.css?v=d9"><link href="https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..700;1,400&display=swap" rel="stylesheet"><link rel="stylesheet" href="css/font-figtree.css?v=d9"><link rel="stylesheet" href="css/pagine.css?v=d9"><link rel="stylesheet" href="css/modo-chiaro.css?v=d9"><script src="js/modo-chiaro.js?v=d9"></script>
+<link rel="stylesheet" href="css/about.css?v=d9"><link rel="stylesheet" href="css/research.css?v=d9"><link rel="stylesheet" href="css/projects.css?v=d9"><link rel="stylesheet" href="css/capitoli.css?v=d9">
 </head>
 <body data-pagina="" data-sezione="projects" data-foto-vere="1" class="ab rs pj">
 <main>
@@ -32,7 +32,7 @@
     <div class="pj-griglia">
       <article class="pj-carta grande" data-c="collab material"><figure><img data-vera src="img/projects/interlacing-the-living.jpg" alt="Interlaced alginate structures in soft colours" loading="lazy"></figure><div class="pj-testo"><p class="pj-meta">2026 · Iuav University of Venice</p><h3>Interlacing the Living</h3><p>A dialogue between alginate biomaterials and textile structures, developed with textile and surface designer Leonardo Martines: interlacing as a meeting point between material and structure.</p><p class="pj-cat">Collaborations · Material Development</p></div></article>
       <article class="pj-carta" data-c="independent exhib"><div class="pj-segnaposto"><span>Photos coming soon</span></div><div class="pj-testo"><p class="pj-meta">2025 · VBRA, Venice</p><h3>IUAV Final Collection</h3><p>A selection of pieces from the final collection developed at Iuav University of Venice, presented on the runway at VBRA, Venice.</p><p class="pj-cat">Independent Projects · Exhibitions &amp; Installations</p></div></article>
-      <article class="pj-carta" data-c="collab exhib"><figure><img data-vera src="img/projects/tramar.jpg" alt="Participants working with biomaterials on the floor at Ocean Space" loading="lazy"></figure><div class="pj-testo"><p class="pj-meta">2025 · Ocean Space, TBA21 Academy, Venice</p><h3>TRAMAR</h3><p>Developed within Tavole Conviviali, Paesaggi in Movimento: a collective exploration of alginate-based biomaterials and the relationships between matter, environment and gesture.</p><p class="pj-cat">Collaborations · Exhibitions &amp; Installations</p></div></article>
+      <article class="pj-carta" id="tramar" data-progetto="tramar" data-c="collab exhib"><figure><img data-vera src="img/projects/tramar.jpg" alt="Participants working with biomaterials on the floor at Ocean Space" loading="lazy"></figure><div class="pj-testo"><p class="pj-meta">2025 · Ocean Space, TBA21 Academy, Venice</p><h3>TRAMAR</h3><p>Developed within Tavole Conviviali, Paesaggi in Movimento: a collective exploration of alginate-based biomaterials and the relationships between matter, environment and gesture.</p><p class="pj-cat">Collaborations · Exhibitions &amp; Installations</p></div></article>
       <article class="pj-carta" data-c="collab exhib"><div class="pj-segnaposto"><span>Photos coming soon</span></div><div class="pj-testo"><p class="pj-meta">2025 · Monastero di Santa Maria della Misericordia, Missaglia</p><h3>Figuring Drowser on Wet Grounds</h3><p>An artistic collaboration with Camilla Dalmazio: a biomaterial costume-sculpture created for a performance.</p><p class="pj-cat">Collaborations · Exhibitions &amp; Installations</p></div></article>
       <article class="pj-carta grande" data-c="independent"><figure><img data-vera src="img/projects/mermaid-bag.jpg" alt="Mermaid Bag on the lagoon sand" loading="lazy"></figure><div class="pj-testo"><p class="pj-meta">Independent project</p><h3>Mermaid Bag</h3><p>A bag crocheted with alginate yarn, where material experimentation, the behaviour of the yarn, manual technique and object design meet.</p><p class="pj-cat">Independent Projects</p></div></article>
     </div>
@@ -40,7 +40,7 @@
   </div>
 </section>
 
-<section class="sez pj-pubblicazioni">
+<section class="sez pj-pubblicazioni" id="publications">
   <div class="wrap">
     <h2>Publications &amp; Theses</h2>
     <h3 class="ab-sotto">Publications</h3>
@@ -69,6 +69,10 @@
 bs.forEach(function(b){b.addEventListener('click',function(){var f=b.dataset.f,n=0;bs.forEach(function(x){x.classList.toggle('su',x===b);});
 cs.forEach(function(c){var ok=f==='all'||c.dataset.c.split(' ').indexOf(f)>=0;c.hidden=!ok;if(ok)n++;});if(v)v.hidden=n>0;});});})();
 </script>
-<script src="js/contenuti.js?v=d8"></script><script src="js/sito.js?v=d8"></script>
-<script src="js/pagine.js?v=d8"></script>
+<script src="js/contenuti.js?v=d9"></script><script src="js/esperienze.js?v=d9"></script>
+<script>
+/* link reciproci Projects -> Learning (12/12): una carta con data-progetto mostra le esperienze collegate in esperienze.js, senza duplicare i dati */
+(function(){var E=window.EMI;if(!E||!E.esperienzePerProgetto)return;document.querySelectorAll('.pj-carta[data-progetto]').forEach(function(c){var xs=E.esperienzePerProgetto(c.dataset.progetto);if(!xs.length)return;var t=c.querySelector('.pj-testo');t.insertAdjacentHTML('beforeend','<p class="pj-learning">Also in Learning: '+xs.map(function(x){return '<a href="experience.html?id='+x.id+'">'+x.titolo+' →</a>';}).join('<br>')+'</p>');});})();
+</script><script src="js/sito.js?v=d9"></script>
+<script src="js/pagine.js?v=d9"></script>
 </body></html>

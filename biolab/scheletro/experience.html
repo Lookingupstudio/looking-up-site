@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Learning experience · Emi BioLab</title>
+<meta name="description" content="A selected learning experience by Emi BioLab: workshop design and facilitation, collective experimentation with alginate-based biomaterials.">
+<meta name="robots" content="noindex">
+<meta property="og:title" content="Learning experience · Emi BioLab"><meta property="og:description" content="A selected learning experience by Emi BioLab."><meta property="og:image" content="img/learning/tramar-ocean-space.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css?v=d9"><link rel="stylesheet" href="css/tema-test3.css?v=d9"><link rel="stylesheet" href="css/palette.css?v=d9"><link rel="stylesheet" href="css/transizioni.css?v=d9"><script src="js/transizioni.js?v=d9" defer></script><link rel="stylesheet" href="css/menu-mobile.css?v=d9"><link rel="stylesheet" href="css/font-figtree.css?v=d9"><link rel="stylesheet" href="css/pagine.css?v=d9"><link rel="stylesheet" href="css/modo-chiaro.css?v=d9"><script src="js/modo-chiaro.js?v=d9"></script>
+<link rel="stylesheet" href="css/about.css?v=d9"><link rel="stylesheet" href="css/research.css?v=d9"><link rel="stylesheet" href="css/capitoli.css?v=d9"><link rel="stylesheet" href="css/learning.css?v=d9">
+</head>
+<body data-pagina="" data-sezione="education" data-foto-vere="1" class="ab rs lr ex">
+<!-- TEMPLATE "Individual experience" (brief di Emi 12/12): una sola pagina per tutte le esperienze,
+     experience.html?id=<id> legge i dati da js/esperienze.js. Le sezioni vuote non compaiono,
+     così la pagina regge testi lunghi o corti e tante o poche foto. -->
+<main id="esperienza"></main>
+<script src="js/contenuti.js?v=d9"></script><script src="js/esperienze.js?v=d9"></script>
+<script>
+(function () {
+  var E = window.EMI, main = document.getElementById('esperienza');
+  var esc = function (s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); };
+  var id = new URLSearchParams(location.search).get('id') || E.esperienze[0].id;
+  var x = E.esperienza(id);
+  if (!x) { main.innerHTML = '<section class="hero"><div class="wrap"><a class="ex-torna" href="education.html#experiences">← Learning</a><h1><span class="macchia">Experience not found</span></h1></div></section>'; return; }
+  document.title = x.titolo + ' · Emi BioLab';
+  var md = document.querySelector('meta[name=description]'); if (md) md.content = x.sintesi;
+  var ps = function (a) { return (a || []).map(function (p) { return '<p>' + esc(p) + '</p>'; }).join(''); };
+  var media = function (m, cls) { return m.src ? '<figure' + (cls ? ' class="' + cls + '"' : '') + '><img data-vera src="' + esc(m.src) + '" alt="' + esc(m.alt) + '" loading="lazy"></figure>'
+    : '<figure' + (cls ? ' class="' + cls + '"' : '') + '><div class="lr-segnaposto"><span>Photo to come<small>' + esc(m.segnaposto) + '</small></span></div></figure>'; };
+  var h = '';
+
+  /* titolo e metadati su fondo pulito, immagine principale sotto */
+  var c = x.copertina || {};
+  h += '<section class="hero"><div class="wrap"><a class="ex-torna" href="education.html#experiences">← Learning</a>' +
+    '<p class="occhiello">Selected learning experience</p><h1><span class="macchia">' + esc(x.titolo) + '</span></h1>' +
+    '<div class="ex-meta"><p class="ex-ente">' + esc(x.ente) + '</p><p>' + esc(x.luogo) + ' · ' + esc(x.data || x.anno) + '</p>' +
+    x.righe.map(function (r) { return '<p>' + esc(r) + '</p>'; }).join('') + '</div>' +
+    '<div class="hero-foto">' + (c.src ? '<img data-vera src="' + esc(c.src) + '" alt="' + esc(c.alt) + '">' : '<div class="lr-segnaposto"><span>Main photo to come<small>' + esc(c.segnaposto) + '</small></span></div>') + '</div></div></section>';
+
+  /* overview: sintesi + overview, a fianco il ruolo di Emi BioLab e i dati */
+  var dati = [['Institution', x.ente], ['Location', x.luogo], ['Year', x.anno]];
+  h += '<section class="sez ex-overview"><div class="wrap"><p class="occhiello">Overview</p><div class="ex-intro"><div>' +
+    (x.ruolo ? '<div class="ex-ruolo"><p class="lr-etichetta">Emi BioLab\'s role</p><p>' + esc(x.ruolo) + '</p></div>' : '') +
+    '<dl class="ex-crediti">' + dati.map(function (d) { return '<div><dt>' + d[0] + '</dt><dd>' + esc(d[1]) + '</dd></div>'; }).join('') + '</dl></div>' +
+    '<div class="ex-testo"><p class="lead">' + esc(x.sintesi) + '</p>' + ps(x.overview) + '</div></div></div></section>';
+
+  /* descrizione dell'attività */
+  if (x.descrizione.length) h += '<section class="sez ex-descrizione"><div class="wrap"><p class="occhiello">The workshop</p><div class="lr-colonna ex-testo">' + ps(x.descrizione) + '</div></div></section>';
+
+  /* documentazione: galleria e video facoltativo */
+  if (x.galleria.length || x.video) {
+    h += '<section class="sez ex-documentazione"><div class="wrap"><p class="occhiello">Documentation</p>' +
+      (x.video ? '<div class="ex-video"><video controls playsinline preload="metadata" poster="' + esc(x.video.poster || '') + '"><source src="' + esc(x.video.src) + '"></video></div>' : '') +
+      '<div class="ex-galleria">' + x.galleria.map(function (m) { return media(m); }).join('') + '</div></div></section>';
+  }
+
+  /* contesto e crediti */
+  if (x.contesto.length || x.crediti.length) {
+    h += '<section class="sez ex-contesto"><div class="wrap"><p class="occhiello">Context and credits</p>' +
+      (x.contesto.length ? '<div class="lr-colonna ex-testo">' + ps(x.contesto) + '</div>' : '') +
+      (x.crediti.length ? '<dl class="ex-crediti" style="margin-top:40px">' + x.crediti.map(function (d) { return '<div><dt>' + esc(d[0]) + '</dt><dd>' + esc(d[1]) + '</dd></div>'; }).join('') + '</dl>' : '') +
+      '</div></section>';
+  }
+
+  /* collegamenti: progetti (Projects), pubblicazioni, altre esperienze collegate davvero */
+  var righe = [];
+  x.progetti.forEach(function (pid) { var p = E.progetti[pid]; if (!p) return;
+    righe.push(p.link ? '<li><a href="' + esc(p.link) + '"><span class="tipo">Project</span><b>' + esc(p.titolo) + '</b><i>→</i></a></li>'
+      : '<li><span class="ex-riga"><span class="tipo">Project</span><b>' + esc(p.titolo) + '</b><span class="bozza">Project page to come</span></span></li>'); });
+  x.pubblicazioni.forEach(function (p) { righe.push('<li><a href="' + esc(p.link) + '"><span class="tipo">Publication</span><b>' + esc(p.titolo) + '</b><i>→</i></a></li>'); });
+  x.collegate.forEach(function (cid) { var o = E.esperienza(cid); if (!o) return;
+    righe.push('<li><a href="experience.html?id=' + esc(o.id) + '"><span class="tipo">Learning</span><b>' + esc(o.titolo) + '</b><i>→</i></a></li>'); });
+  if (righe.length) h += '<section class="sez ex-relazioni"><div class="wrap"><p class="occhiello">Related</p><ul class="ex-collegati">' + righe.join('') + '</ul></div></section>';
+
+  /* altre esperienze */
+  var i = E.esperienze.indexOf(x), altre = [1, 2, 3].map(function (k) { return E.esperienze[(i + k) % E.esperienze.length]; });
+  h += '<section class="sez ex-altre-sez"><div class="wrap"><p class="occhiello">More learning experiences</p><div class="ex-altre">' + altre.map(function (o) {
+    var oc = o.copertina || {};
+    return '<a class="lr-esp" href="experience.html?id=' + esc(o.id) + '">' + (oc.src ? '<figure><img data-vera src="' + esc(oc.src) + '" alt="' + esc(oc.alt) + '" loading="lazy"></figure>' : '<figure><div class="lr-segnaposto"><span>Photo to come</span></div></figure>') +
+      '<p class="lr-esp-meta">' + esc(o.ente) + '<br>' + esc(o.luogo) + ' · ' + esc(o.anno) + '</p><h3>' + esc(o.titolo) + '</h3></a>'; }).join('') + '</div></div></section>';
+
+  /* invito */
+  h += '<section class="sez rs-contatto lr-invito"><div class="wrap"><h2>Interested in developing a workshop, learning experience or educational collaboration?</h2><p>Get in touch to explore possibilities.</p><a class="ed-bottone" href="contact.html">Contact Emi BioLab <i>→</i></a></div></section>';
+  main.innerHTML = h;
+})();
+</script>
+<script src="js/sito.js?v=d9"></script>
+<script src="js/pagine.js?v=d9"></script>
+</body></html>
