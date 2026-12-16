@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Offroad Club Monaco News · Il punto</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;600;900&display=swap" rel="stylesheet">
+<style>
+:root{--n:#0B0B0B;--o:#D4BC8C;--a:#F3EEE4;--r:#E40C24;--g:#a59d8d;--l:#3a3326}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-snap-type:y proximity}
+body{background:var(--n);color:var(--a);font-family:"Avenir","Avenir Next","Nunito Sans",sans-serif;-webkit-font-smoothing:antialiased}
+section{min-height:100vh;min-height:100svh;position:relative;display:flex;align-items:center;padding:110px 7vw 120px;scroll-snap-align:start;overflow:hidden}
+section::after{content:"";position:absolute;left:0;right:0;bottom:0;height:12px;background:repeating-linear-gradient(90deg,var(--r) 0 12px,var(--a) 12px 24px);transform:scaleX(0);transform-origin:left;transition:transform 1.2s cubic-bezier(.2,.7,.2,1) .2s}
+section.in::after{transform:scaleX(1)}
+.w{width:100%;max-width:1240px;margin:0 auto}
+.ey{font-weight:900;font-size:13px;letter-spacing:.32em;text-transform:uppercase;color:var(--o)}
+h1,h2{font-weight:900;text-transform:uppercase;line-height:1.02;letter-spacing:.01em}
+h1{font-size:clamp(44px,7vw,96px);margin-top:20px}
+h2{font-size:clamp(32px,4.4vw,58px);margin-top:14px}
+.oro{color:var(--o)}
+p{font-size:clamp(16px,1.3vw,19px);line-height:1.55;color:#D8D2C6}
+.lead{max-width:640px;margin-top:26px;font-size:clamp(17px,1.5vw,21px)}
+.grid{display:grid;gap:26px;margin-top:46px}
+.g2{grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}.g3{grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.box{border:1px solid var(--l);border-radius:10px;padding:34px 32px;background:linear-gradient(180deg,#121110,#0d0c0b)}
+.box.no{border:2px solid var(--r)}.box.si{border:2px solid var(--o)}
+.box h3{font-weight:900;text-transform:uppercase;font-size:20px;margin:10px 0 12px;letter-spacing:.02em}
+.lbl{font-weight:900;font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:var(--o)}
+.box.no .lbl{color:var(--r)}
+.handle{font-family:Menlo,monospace;color:var(--o);font-size:15px;margin:4px 0 10px}
+/* animazioni */
+.rv{opacity:0;transform:translateY(34px);filter:blur(8px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1),filter .9s}
+.in .rv{opacity:1;transform:none;filter:none}
+.in .rv:nth-child(2){transition-delay:.12s}.in .rv:nth-child(3){transition-delay:.24s}.in .rv:nth-child(4){transition-delay:.36s}
+.d1{transition-delay:.15s!important}.d2{transition-delay:.3s!important}.d3{transition-delay:.45s!important}.d4{transition-delay:.6s!important}
+/* copertina */
+#cover{background:radial-gradient(70% 80% at 75% 50%,#221d14,var(--n) 70%)}
+#cover .w{display:grid;grid-template-columns:1.2fr .8fr;align-items:center;gap:40px}
+#cover img{width:min(360px,70vw);justify-self:center;animation:gira 1.6s cubic-bezier(.2,.7,.2,1) both;filter:drop-shadow(0 30px 60px rgba(212,188,140,.18))}
+@keyframes gira{from{opacity:0;transform:rotate(-140deg) scale(.6);filter:blur(12px)}}
+.scroll{position:absolute;left:7vw;bottom:44px;font-size:12px;letter-spacing:.3em;color:var(--g);text-transform:uppercase}
+.scroll i{display:inline-block;width:1px;height:28px;background:var(--o);vertical-align:middle;margin-left:14px;animation:sc 1.6s infinite}
+@keyframes sc{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
+/* telefono */
+#profilo .w{display:grid;grid-template-columns:1fr auto;gap:60px;align-items:center}
+.iph{height:min(800px,calc(100vh - 80px));width:calc(min(800px,100vh - 80px)*.4875);border-radius:58px;background:#1c1a17;padding:12px;box-shadow:0 0 0 2px var(--l),0 50px 110px rgba(0,0,0,.75),0 0 120px rgba(212,188,140,.08)}
+.iph iframe{width:100%;height:100%;border:0;border-radius:47px;background:#000;display:block}
+.hint{margin-top:26px;font-size:14px;color:var(--g);letter-spacing:.06em}
+.hint b{color:var(--o)}
+/* flusso */
+.flow{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:0;margin-top:56px}
+.st{padding:28px 28px 0 0;position:relative}
+.st::before{content:"";position:absolute;left:0;right:0;top:0;height:3px;background:var(--o);transform:scaleX(0);transform-origin:left;transition:transform .7s ease}
+.in .st::before{transform:scaleX(1)}
+.in .st:nth-child(2)::before{transition-delay:.35s}.in .st:nth-child(3)::before{transition-delay:.7s}.in .st:nth-child(4)::before{transition-delay:1.05s}
+.st .n{font-weight:900;color:var(--o);font-size:13px;letter-spacing:.2em}
+.st h3{font-weight:900;text-transform:uppercase;font-size:19px;margin:10px 0}
+/* barre */
+.ads{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:60px;margin-top:40px;align-items:end}
+.bars{display:flex;gap:28px;align-items:flex-end;height:300px;padding-top:50px;border-bottom:1px solid var(--l)}
+.bar{flex:1;max-width:100px;background:var(--o);position:relative;height:0;transition:height 1.3s cubic-bezier(.2,.7,.2,1)}
+.bar.lo{background:var(--l)}
+.bar b{position:absolute;top:-40px;left:0;right:0;text-align:center;font-weight:900;font-size:26px}
+.bar span{position:absolute;bottom:-32px;left:-10px;right:-10px;text-align:center;font-size:13px;color:var(--g);letter-spacing:.1em}
+ul{list-style:none}
+li{padding:10px 0 10px 24px;position:relative;font-size:clamp(16px,1.3vw,19px);line-height:1.5;color:#D8D2C6}
+li::before{content:"";position:absolute;left:0;top:19px;width:8px;height:8px;background:var(--r)}
+li b{color:var(--a)}
+.step{display:flex;gap:28px;align-items:baseline;border-bottom:1px solid var(--l);padding:22px 0}
+.step .n{font-weight:900;font-size:34px;color:var(--o);width:40px}
+.step p{font-size:clamp(17px,1.5vw,21px)}.step b{color:var(--a)}
+.cta{display:inline-block;margin-top:40px;background:var(--r);color:#fff;text-decoration:none;font-weight:900;letter-spacing:.24em;text-transform:uppercase;font-size:13px;padding:18px 34px;border-radius:40px}
+nav{position:fixed;right:22px;top:50%;transform:translateY(-50%);display:flex;flex-direction:column;gap:12px;z-index:9}
+nav a{width:8px;height:8px;border-radius:50%;background:#ffffff33;transition:.3s}
+nav a.on{background:var(--o);transform:scale(1.4)}
+.foot{position:absolute;right:7vw;bottom:34px;font-size:11px;letter-spacing:.3em;color:#7d7668;text-transform:uppercase}
+@media(max-width:860px){
+ section{padding:90px 6vw 100px}
+ #cover .w,#profilo .w{grid-template-columns:1fr}
+ #cover img{grid-row:1;width:200px}
+ .iph{width:min(360px,88vw);height:min(740px,calc(88vw*2.05));margin:0 auto}
+ nav{display:none}.foot{display:none}
+}
+@media(prefers-reduced-motion:reduce){.rv,section::after,.bar,.st::before{transition:none!important}}
+</style>
+</head>
+<body>
+<nav id="dots"></nav>
+
+<section id="cover"><div class="w">
+ <div><p class="ey rv">Offroad Club Monaco News · 16 dicembre 2026</p>
+ <h1 class="rv d1">Il punto<br><span class="oro">e come partiamo</span></h1>
+ <p class="lead rv d2">Sito, nome, follower, contenuti e pubblicità: cosa è fatto e cosa vi proponiamo per il lancio del profilo social.</p></div>
+ <img src="logo.png" alt="Offroad Club Monaco">
+</div><div class="scroll">Scorri<i></i></div></section>
+
+<section><div class="w">
+ <p class="ey rv">Il sito</p><h2 class="rv d1">Il magazine è <span class="oro">sul nuovo server</span></h2>
+ <div class="grid g2">
+  <div class="box rv d2"><p class="lbl">Fatto</p><h3>Migrazione completata</h3><p>L’11 dicembre 2026 il magazine è passato sul nuovo server, con certificato di sicurezza attivo, e funziona regolarmente.</p></div>
+  <div class="box si rv d3"><p class="lbl">La proposta</p><h3>Ripartire puliti</h3><p>Un sito WordPress rifatto da zero, senza i difetti del codice precedente: categorie degli articoli e pagina della redazione. All’inizio una sola lingua, per far crescere il sito su Google, poi le traduzioni.</p></div>
+ </div></div><div class="foot">Il punto · 2</div></section>
+
+<section><div class="w">
+ <p class="ey rv">Il nome</p><h2 class="rv d1">Un nome unico, <span class="oro">prima di tutto</span></h2>
+ <div class="grid g2">
+  <div class="box no rv d2"><p class="lbl">Il problema</p><h3>“OCM News” è già usato</h3><p>Su Instagram il nome è già occupato e associato ad altri marchi e organizzazioni. Chi cerca il magazine rischia di trovare altro.</p></div>
+  <div class="box si rv d3"><p class="lbl">La proposta</p><h3>Offroad Club Monaco News</h3><p class="handle">offroadclubmonaconews.com · @offroadclubmonaconews</p><p>Un nome unico, legato al club, uguale per sito e profilo: si trova subito, si ricorda e aiuta anche su Google. Dominio e nome Instagram oggi sono liberi: da registrare subito.</p></div>
+ </div></div><div class="foot">Il punto · 3</div></section>
+
+<section><div class="w">
+ <p class="ey rv">I follower</p><h2 class="rv d1">Due strade, <span class="oro">una consigliata</span></h2>
+ <div class="grid g2">
+  <div class="box no rv d2"><p class="lbl">Sconsigliata</p><h3>Comprare follower</h3><p>20.000 follower subito, ma nessuno interagisce davvero: ogni post andrebbe sponsorizzato per essere visto.</p></div>
+  <div class="box si rv d3"><p class="lbl">Consigliata</p><h3>Crescere davvero</h3><p>Collaborazioni, passaparola del club e pubblicità mirata. Più lenta, ma i follower leggono, commentano e condividono.</p></div>
+ </div></div><div class="foot">Il punto · 4</div></section>
+
+<section><div class="w">
+ <p class="ey rv">Perché li sconsigliamo</p><h2 class="rv d1">I follower <span class="oro">a pagamento</span></h2>
+ <p class="lead rv d2" style="max-width:900px">Si chiamano click farm o phone farm. Il telefono o la persona a volte sono veri, ma seguono il profilo solo perché pagati.</p>
+ <div class="grid g3">
+  <div class="box rv d2"><p class="lbl">1 · Le regole</p><h3>Meta li vieta</h3><p>Comprare follower e Mi piace è contro le regole, comunque siano prodotti. Meta può toglierli o limitare l’account.</p></div>
+  <div class="box rv d3"><p class="lbl">2 · La crescita</p><h3>Frenano il profilo</h3><p>Instagram mostra i post prima di tutto a chi segue. Se nessuno reagisce, li fa vedere a meno persone.</p></div>
+  <div class="box rv d4"><p class="lbl">3 · La reputazione</p><h3>Si vede subito</h3><p>10.000 follower e 15 Mi piace: chi compra pubblicità o cerca partner lo controlla.</p></div>
+ </div></div><div class="foot">Il punto · 5</div></section>
+
+<section id="profilo" style="padding-top:40px;padding-bottom:40px"><div class="w">
+ <div><p class="ey rv">Il profilo</p><h2 class="rv d1">Offroad Club <span class="oro">Monaco News</span></h2>
+ <p class="lead rv d2">Un profilo da testata: nome uguale al sito, biografia, rubriche in evidenza e un articolo al giorno in carosello.</p>
+ <p class="hint rv d3"><b>Provalo:</b> tocca un post per sfogliare il carosello, tocca il logo per le storie video.</p></div>
+ <div class="iph rv d2"><iframe src="../index.html" title="Anteprima del profilo Instagram" loading="lazy"></iframe></div>
+</div><div class="foot">Il punto · 6</div></section>
+
+<section><div class="w">
+ <p class="ey rv">Un articolo al giorno</p><h2 class="rv d1">Dal magazine al profilo, <span class="oro">ci pensiamo noi</span></h2>
+ <div class="flow">
+  <div class="st rv"><p class="n">1</p><h3>Esce l’articolo</h3><p>La redazione pubblica sul magazine, come oggi.</p></div>
+  <div class="st rv"><p class="n">2</p><h3>La grafica</h3><p>Prepariamo copertina e carosello nello stile del profilo.</p></div>
+  <div class="st rv"><p class="n">3</p><h3>Il testo</h3><p>Scriviamo la didascalia e controlliamo ogni dettaglio.</p></div>
+  <div class="st rv"><p class="n">4</p><h3>La programmazione</h3><p>Programmiamo noi il post ogni giorno, all’orario migliore.</p></div>
+ </div>
+ <p class="lead rv d4" style="color:var(--g)">Voi pensate agli articoli: dal magazine al profilo Instagram, ogni giorno, lo seguiamo noi.</p>
+</div><div class="foot">Il punto · 7</div></section>
+
+<section id="ads"><div class="w">
+ <p class="ey rv">Google Ads · I primi cinque giorni</p><h2 class="rv d1">Meno clic, <span class="oro">ma quelli giusti</span></h2>
+ <div class="ads">
+  <div class="rv d2"><p class="lbl">Clic al giorno</p><div class="bars">
+   <div class="bar" data-h="100"><b>42</b><span>12/12</span></div><div class="bar" data-h="71"><b>30</b><span>13/12</span></div>
+   <div class="bar lo" data-h="17"><b>7</b><span>14/12</span></div><div class="bar lo" data-h="17"><b>7</b><span>15/12</span></div></div></div>
+  <ul class="rv d3">
+   <li><b>Campagna attiva dall’11/12</b>, da cinque giorni, in italiano, inglese e francese.</li>
+   <li><b>Cosa abbiamo visto</b>: gran parte del budget andava su ricerche generiche (Gran Premio, rally, yacht, notizie su Monaco).</li>
+   <li><b>Chi cerca il magazine</b> rende di più: 8 clic su 37 visualizzazioni, più di una persona su cinque.</li>
+  </ul>
+ </div>
+ <div class="box si rv d4" style="margin-top:56px"><p class="lbl">Aggiornamento del 16/12</p><p style="margin-top:8px">La campagna ora punta solo su chi cerca il magazine. La campagna F1 Stipendi resta a parte, senza le ricerche di altri siti. Il 18-19/12 ricontrolliamo i dati e correggiamo se serve.</p></div>
+</div><div class="foot">Il punto · 8</div></section>
+
+<section><div class="w">
+ <p class="ey rv">Prossimi passi</p><h2 class="rv d1">Cosa decidiamo <span class="oro">insieme</span></h2>
+ <div style="margin-top:30px;max-width:1000px">
+  <div class="step rv d1"><span class="n">1</span><p><b>La registrazione</b> del dominio e del profilo Instagram.</p></div>
+  <div class="step rv d2"><span class="n">2</span><p><b>La strada per i follower</b>: crescita reale, con il budget per le inserzioni.</p></div>
+  <div class="step rv d3"><span class="n">3</span><p><b>Il nuovo sito</b> e la lingua di partenza.</p></div>
+  <div class="step rv d4"><span class="n">4</span><p><b>La data</b> di lancio del profilo.</p></div>
+ </div>
+ <p class="lead rv d4">Vi proponiamo una breve videochiamata per decidere insieme.</p>
+</div><div class="foot">Il punto · 9</div></section>
+
+<script>
+const S=[...document.querySelectorAll("section")],D=document.getElementById("dots");
+S.forEach((s,i)=>{s.id=s.id||"s"+i;const a=document.createElement("a");a.href="#"+s.id;a.setAttribute("aria-label","Vai alla pagina "+(i+1));D.appendChild(a)});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");
+  if(e.target.id==="ads")e.target.querySelectorAll(".bar").forEach((b,i)=>setTimeout(()=>b.style.height=b.dataset.h+"%",400+i*180));
+  const k=S.indexOf(e.target);D.querySelectorAll("a").forEach((a,j)=>a.classList.toggle("on",j===k))}}),{threshold:.35});
+S.forEach(s=>io.observe(s));
+</script>
+</body>
+</html>
