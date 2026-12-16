@@ -85,6 +85,29 @@ nav a.on{background:var(--o);transform:scale(1.4)}
  nav{display:none}.foot{display:none}
 }
 @media(prefers-reduced-motion:reduce){.rv,section::after,.bar,.st::before{transition:none!important}}
+/* struttura carosello */
+.sl{display:grid;grid-template-columns:repeat(5,1fr);gap:18px;margin-top:44px}
+.sl figure{margin:0}.sl img{width:100%;display:block;border-radius:6px;box-shadow:0 20px 50px rgba(0,0,0,.5)}
+.sl figcaption{margin-top:16px}.sl .n{font-weight:900;color:var(--r);font-size:13px;letter-spacing:.2em}
+.sl h3{font-weight:900;text-transform:uppercase;font-size:16px;margin:6px 0 8px;letter-spacing:.02em}.sl p{font-size:14px;line-height:1.5}
+@media(max-width:860px){.sl{grid-template-columns:repeat(2,1fr)}}
+/* rosso news */
+.two{display:grid;grid-template-columns:1fr auto;gap:70px;align-items:center}.two .ph{width:280px;border-radius:30px;box-shadow:0 0 0 8px #1a1815,0 30px 80px rgba(0,0,0,.6);display:block}
+.fbi{width:100%;max-height:62vh;object-fit:cover;object-position:top;border-radius:12px;margin-top:36px;display:block;box-shadow:0 30px 80px rgba(0,0,0,.5)}
+.hlx{display:flex;gap:34px;margin-top:50px;flex-wrap:wrap}.hlx div{text-align:center}.hlx img{width:120px;height:120px;border-radius:50%;display:block;box-shadow:0 0 0 3px #0B0B0B,0 0 0 5px #3a362f}.hlx span{display:block;margin-top:12px;font-size:15px}
+.stx{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-top:40px}.stx img{width:100%;border-radius:14px;display:block}.stx p{text-align:center;font-size:14px;color:var(--g);margin-top:10px}
+.inx{display:grid;grid-template-columns:repeat(8,1fr);gap:16px;margin-top:40px;max-width:1240px}.inx img{max-height:60vh;object-fit:contain}.inx img{width:100%;border-radius:10px;display:block}
+@media(max-width:700px){.two{grid-template-columns:1fr}.stx{grid-template-columns:repeat(2,1fr)}.inx{grid-template-columns:repeat(3,1fr)}}
+.rn{display:grid;grid-template-columns:repeat(4,1fr);gap:34px 20px;margin-top:46px}
+.rn div{text-align:center}.rn img{width:120px;height:120px;border-radius:50%;display:block;margin:0 auto 14px;box-shadow:0 0 0 3px #2a2620}
+.rn b{display:block;font-size:15px;color:var(--a)}.rn span{font-size:13px;color:var(--g)}
+@media(max-width:700px){.rn{grid-template-columns:repeat(2,1fr)}}
+.rn .noi img{width:150px;height:150px;box-shadow:0 0 0 4px var(--o),0 20px 60px rgba(228,12,36,.35)}.rn .noi b{color:var(--o)}
+/* scelta profilo */
+.sc4{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:40px 24px;margin-top:50px}
+.sc4 div{text-align:center}.sc4 .big{width:190px;height:190px;border-radius:50%;display:block;margin:0 auto;box-shadow:0 0 0 3px #2a2620}
+.sc4 .sm{display:flex;gap:14px;justify-content:center;align-items:center;margin:18px 0 14px}.sc4 .sm img{border-radius:50%}
+.sc4 .n{margin-top:22px;font-weight:900;font-size:30px;color:var(--r)}.sc4 b{display:block;font-size:17px;margin-top:4px}.sc4 span{font-size:14px;color:var(--g)}
 </style>
 </head>
 <body>
@@ -93,31 +116,88 @@ nav a.on{background:var(--o);transform:scale(1.4)}
 <section id="cover"><div class="w">
  <div><p class="ey rv">Offroad Club Monaco News · 16 dicembre 2026</p>
  <h1 class="rv d1">Il punto<br><span class="oro">e come partiamo</span></h1>
- <p class="lead rv d2">Sito, nome, follower e contenuti: cosa è fatto e cosa vi proponiamo per il lancio del profilo social.</p></div>
+ <p class="lead rv d2">Il profilo social della testata, passo per passo: dal feed alle storie. Poi sito, nome e prossimi passi.</p></div>
  <img src="logo.png" alt="Offroad Club Monaco">
 </div><div class="scroll">Scorri<i></i></div></section>
-
+<section><div class="w two"><div>
+ <p class="ey rv">Il profilo · 1 · Il feed</p><h2 class="rv d1">Nove articoli, <span class="oro">un profilo</span></h2>
+ <p class="lead rv d2">Partiamo da ciò che si vede per primo. Il magazine ha già 93 articoli: sul profilo si parte dai primi nove, in carosello, e poi uno al giorno.</p></div>
+ <img class="ph rv d2" src="rif/feed-ig.jpg" alt="" loading="lazy"></div><div class="foot">Il punto · 1</div></section>
+<section><div class="w">
+ <p class="ey rv">Il profilo · 2 · Il post</p><h2 class="rv d1">Cosa racconta <span class="oro">ogni slide</span></h2>
+ <p class="lead rv d2" style="max-width:900px">Apriamo uno dei nove post. Ogni articolo diventa un carosello di 4 o 5 slide, con più foto diverse: quelle dell’articolo e quelle dell’archivio del magazine sullo stesso tema, ognuna con il suo credito.</p>
+ <div class="sl">
+  <figure class="rv d1"><img src="../img/a03-1.jpg" alt="" loading="lazy"><figcaption><p class="n">1</p><h3>La copertina</h3><p>Una foto piena dell’articolo, la categoria e il titolo. Deve fermare chi scorre.</p></figcaption></figure>
+  <figure class="rv d2"><img src="../img/a03-2.jpg" alt="" loading="lazy"><figcaption><p class="n">2</p><h3>Il cuore</h3><p>L’attacco dell’articolo con una foto nuova e una domanda che incuriosisce.</p></figcaption></figure>
+  <figure class="rv d3"><img src="../img/a03-3.jpg" alt="" loading="lazy"><figcaption><p class="n">3</p><h3>Il dato</h3><p>Un numero che colpisce, spiegato in una riga, con un’altra foto.</p></figcaption></figure>
+  <figure class="rv d4"><img src="../img/a03-4.jpg" alt="" loading="lazy"><figcaption><p class="n">4</p><h3>I punti</h3><p>La notizia in breve, punto per punto, per chi vuole capire in pochi secondi.</p></figcaption></figure>
+  <figure class="rv d4"><img src="../img/a03-5.jpg" alt="" loading="lazy"><figcaption><p class="n">5</p><h3>L’invito</h3><p>Il logo e l’invito a leggere l’articolo completo sul magazine, link in bio.</p></figcaption></figure>
+ </div>
+</div><div class="foot">Il punto · 2</div></section>
+<section><div class="w">
+ <p class="ey rv">Il profilo · 3 · Il ritmo</p><h2 class="rv d1">Dal magazine al profilo, <span class="oro">ci pensiamo noi</span></h2>
+ <div class="flow">
+  <div class="st rv"><p class="n">1</p><h3>Esce l’articolo</h3><p>La redazione pubblica sul magazine, come oggi.</p></div>
+  <div class="st rv"><p class="n">2</p><h3>La grafica</h3><p>Prepariamo copertina e carosello nello stile del profilo.</p></div>
+  <div class="st rv"><p class="n">3</p><h3>Il testo</h3><p>Scriviamo la didascalia e controlliamo ogni dettaglio.</p></div>
+  <div class="st rv"><p class="n">4</p><h3>La programmazione</h3><p>Programmiamo noi il post ogni giorno, all’orario migliore.</p></div>
+ </div>
+ <p class="lead rv d4" style="color:var(--g)">Dopo i primi nove, un articolo al giorno. Voi pensate agli articoli: dal magazine al profilo, ogni giorno, lo seguiamo noi.</p>
+</div><div class="foot">Il punto · 3</div></section>
+<section><div class="w">
+ <p class="ey rv">Il profilo · 4 · La foto profilo</p><h2 class="rv d1">Scegliete <span class="oro">voi</span></h2>
+ <p class="lead rv d2" style="max-width:900px">Saliamo in cima al profilo. Il badge del club resta sempre identico, cambia quello che gli sta intorno.</p>
+ <div class="sc4"><div class="rv d1"><img class="big" src="rif/scelta-meta.jpg" alt="" loading="lazy"><p class="n">1</p><b>Il badge su rosso e bianco</b><span>Come le storie in evidenza</span></div><div class="rv d2"><img class="big" src="rif/scelta-strisce.jpg" alt="" loading="lazy"><p class="n">2</p><b>Il badge con le strisce</b><span>Gli scacchi bianchi e rossi del club</span></div><div class="rv d3"><img class="big" src="rif/scelta-nero.jpg" alt="" loading="lazy"><p class="n">3</p><b>Logo con NEWS, su nero</b><span>Il nome della testata nel cerchio</span></div><div class="rv d4"><img class="big" src="rif/scelta-panna.jpg" alt="" loading="lazy"><p class="n">4</p><b>Logo con NEWS, su panna</b><span>La versione chiara</span></div></div>
+</div><div class="foot">Il punto · 4</div></section>
+<section><div class="w">
+ <p class="ey rv">Il profilo · 5 · Il colore</p><h2 class="rv d1">Il rosso <span class="oro">delle notizie</span></h2>
+ <p class="lead rv d2" style="max-width:900px">Perché il rosso? Le grandi testate, internazionali e locali, usano il rosso nella foto profilo: nel feed è il colore che dice “notizie”. Per Offroad Club Monaco News il rosso diventa la nostra scia: <b>The Wake</b>, il segno che il club lascia dove passa, ora fatto di notizie.</p>
+ <div class="rn"><div class="rv d1"><img src="rif/bbcnews.jpg" alt="BBC News" loading="lazy"><b>BBC News</b><span>31,5 mln follower</span></div><div class="rv d2"><img src="rif/cnn.jpg" alt="CNN" loading="lazy"><b>CNN</b><span>24,3 mln follower</span></div><div class="rv d3"><img src="rif/foxnews.jpg" alt="Fox News" loading="lazy"><b>Fox News</b><span>12,6 mln follower</span></div><div class="rv d4"><img src="rif/theeconomist.jpg" alt="The Economist" loading="lazy"><b>The Economist</b><span>9 mln follower</span></div><div class="rv d1"><img src="rif/skynews.jpg" alt="Sky News" loading="lazy"><b>Sky News</b><span>3,4 mln follower</span></div><div class="rv d2"><img src="rif/vaticannews.jpg" alt="Vatican News" loading="lazy"><b>Vatican News</b><span>3 mln follower</span></div><div class="rv d3"><img src="rif/skytg24.jpg" alt="Sky TG24" loading="lazy"><b>Sky TG24</b><span>1,7 mln follower</span></div><div class="rv d4"><img src="rif/monacomatin.jpg" alt="Monaco Matin" loading="lazy"><b>Monaco Matin</b><span>82.200 follower</span></div></div>
+</div><div class="foot">Il punto · 5</div></section>
+<section><div class="w">
+ <p class="ey rv">Il profilo · 6 · Le storie in evidenza</p><h2 class="rv d1">Una per lingua, <span class="oro">più Info</span></h2>
+ <p class="lead rv d2" style="max-width:900px">Sotto la biografia, le storie in evidenza. Quattro evidenze, una per lingua: ogni storia di un articolo va nell’evidenza della sua lingua. In Info il magazine e le sue firme.</p>
+ <div class="hlx"><div class="rv d1"><img src="../img/hl-italiano.jpg" alt=""><span>Italiano</span></div><div class="rv d2"><img src="../img/hl-francais.jpg" alt=""><span>Français</span></div><div class="rv d3"><img src="../img/hl-english.jpg" alt=""><span>English</span></div><div class="rv d4"><img src="../img/hl-deutsch.jpg" alt=""><span>Deutsch</span></div><div class="rv d4"><img src="../img/hl-info.jpg" alt=""><span>Info</span></div></div>
+</div><div class="foot">Il punto · 6</div></section>
+<section><div class="w">
+ <p class="ey rv">Il profilo · 7 · Le storie</p><h2 class="rv d1">Ogni articolo <span class="oro">in 4 lingue</span></h2>
+ <p class="lead rv d2" style="max-width:900px">Dentro le evidenze delle lingue. Per ogni articolo quattro storie, una per lingua, ognuna salvata nella sua evidenza. Lo sfondo sfocato fa venire voglia di aprirlo: il link porta all’articolo nella lingua giusta.</p>
+ <div class="stx"><figure class="rv d1"><img src="rif/storia-it.jpg" alt="" loading="lazy"><p>Leggi in italiano</p></figure><figure class="rv d2"><img src="rif/storia-fr.jpg" alt="" loading="lazy"><p>Lire en français</p></figure><figure class="rv d3"><img src="rif/storia-en.jpg" alt="" loading="lazy"><p>Read in English</p></figure><figure class="rv d4"><img src="rif/storia-de.jpg" alt="" loading="lazy"><p>Auf Deutsch lesen</p></figure></div>
+</div><div class="foot">Il punto · 7</div></section>
+<section><div class="w">
+ <p class="ey rv">Il profilo · 8 · Info</p><h2 class="rv d1">Il magazine <span class="oro">e le sue firme</span></h2>
+ <p class="lead rv d2" style="max-width:900px">E dentro Info: una storia di presentazione, una per il direttore e una per ogni firma, con il tema che segue. Le foto professionali dei redattori le aggiungiamo appena ce le mandate.</p>
+ <div class="inx"><img class="rv d1" src="rif/info-00-chi-siamo.jpg" alt="" loading="lazy"><img class="rv d2" src="rif/info-00b-andrea-munari.jpg" alt="" loading="lazy"><img class="rv d3" src="rif/info-01-alessandra-tosca.jpg" alt="" loading="lazy"><img class="rv d4" src="rif/info-02-andrea-carteny.jpg" alt="" loading="lazy"><img class="rv d4" src="rif/info-03-annalisa-tarquini-poli.jpg" alt="" loading="lazy"><img class="rv d4" src="rif/info-04-maurizio-abbati.jpg" alt="" loading="lazy"><img class="rv d4" src="rif/info-05-maurizio-dimaggio.jpg" alt="" loading="lazy"><img class="rv d4" src="rif/info-06-paolo-ciccarone.jpg" alt="" loading="lazy"></div>
+</div><div class="foot">Il punto · 8</div></section>
+<section id="profilo" style="padding-top:40px;padding-bottom:40px"><div class="w">
+ <div><p class="ey rv">Il profilo · 9 · Tutto insieme</p><h2 class="rv d1">Offroad Club <span class="oro">Monaco News</span></h2>
+ <p class="lead rv d2">Ora tutto insieme: un profilo da testata, con nome uguale al sito, biografia, storie in evidenza e un articolo al giorno in carosello.</p>
+ <p class="hint rv d3">La foto profilo qui è solo un esempio: la scegliete voi più avanti.<br><b>Provalo:</b> tocca un post per sfogliare il carosello, tocca il logo per le storie video.</p></div>
+ <div class="iph rv d2"><iframe src="../index.html" title="Anteprima del profilo Instagram" loading="lazy"></iframe></div>
+</div><div class="foot">Il punto · 9</div></section>
+<section><div class="w">
+ <p class="ey rv">Facebook</p><h2 class="rv d1">La pagina <span class="oro">Facebook</span></h2>
+ <p class="lead rv d2" style="max-width:900px">Lo stesso profilo anche su Facebook: copertina nera con il logo e la striscia a scacchi, la foto profilo e gli stessi caroselli, con il link diretto all’articolo.</p>
+ <img class="fbi rv d3" src="rif/fb-pagina.jpg" alt="" loading="lazy">
+</div><div class="foot">Il punto · 10</div></section>
 <section><div class="w">
  <p class="ey rv">Il sito</p><h2 class="rv d1">Il magazine è <span class="oro">sul nuovo server</span></h2>
  <div class="grid g2">
   <div class="box rv d2"><p class="lbl">Fatto</p><h3>Migrazione completata</h3><p>L’11 dicembre 2026 il magazine è passato sul nuovo server, con certificato di sicurezza attivo, e funziona regolarmente.</p></div>
   <div class="box si rv d3"><p class="lbl">La proposta</p><h3>Ripartire puliti</h3><p>Un sito WordPress rifatto da zero, senza i difetti del codice precedente: categorie degli articoli e pagina della redazione. All’inizio una sola lingua, per far crescere il sito su Google, poi le traduzioni.</p></div>
- </div></div><div class="foot">Il punto · 2</div></section>
-
+ </div></div><div class="foot">Il punto · 11</div></section>
 <section><div class="w">
  <p class="ey rv">Il nome</p><h2 class="rv d1">Un nome unico, <span class="oro">prima di tutto</span></h2>
  <div class="grid g2">
   <div class="box no rv d2"><p class="lbl">Il problema</p><h3>“OCM News” è già usato</h3><p>Su Instagram il nome è già occupato e associato ad altri marchi e organizzazioni. Chi cerca il magazine rischia di trovare altro.</p></div>
   <div class="box si rv d3"><p class="lbl">La proposta</p><h3>Offroad Club Monaco News</h3><p class="handle">offroadclubmonaconews.com · @offroadclubmonaconews</p><p>Un nome unico, legato al club, uguale per sito e profilo: si trova subito, si ricorda e aiuta anche su Google. Dominio e nome Instagram oggi sono liberi: da registrare subito.</p></div>
- </div></div><div class="foot">Il punto · 3</div></section>
-
+ </div></div><div class="foot">Il punto · 12</div></section>
 <section><div class="w">
  <p class="ey rv">I follower</p><h2 class="rv d1">Due strade, <span class="oro">una consigliata</span></h2>
  <div class="grid g2">
   <div class="box no rv d2"><p class="lbl">Sconsigliata</p><h3>Comprare follower</h3><p>20.000 follower subito, ma nessuno interagisce davvero: ogni post andrebbe sponsorizzato per essere visto.</p></div>
   <div class="box si rv d3"><p class="lbl">Consigliata</p><h3>Crescere davvero</h3><p>Collaborazioni, passaparola del club e pubblicità mirata. Più lenta, ma i follower leggono, commentano e condividono.</p></div>
- </div></div><div class="foot">Il punto · 4</div></section>
-
+ </div></div><div class="foot">Il punto · 13</div></section>
 <section><div class="w">
  <p class="ey rv">Perché li sconsigliamo</p><h2 class="rv d1">I follower <span class="oro">a pagamento</span></h2>
  <p class="lead rv d2" style="max-width:900px">Si chiamano click farm o phone farm. Il telefono o la persona a volte sono veri, ma seguono il profilo solo perché pagati.</p>
@@ -125,26 +205,7 @@ nav a.on{background:var(--o);transform:scale(1.4)}
   <div class="box rv d2"><p class="lbl">1 · Le regole</p><h3>Meta li vieta</h3><p>Comprare follower e Mi piace è contro le regole, comunque siano prodotti. Meta può toglierli o limitare l’account.</p></div>
   <div class="box rv d3"><p class="lbl">2 · La crescita</p><h3>Frenano il profilo</h3><p>Instagram mostra i post prima di tutto a chi segue. Se nessuno reagisce, li fa vedere a meno persone.</p></div>
   <div class="box rv d4"><p class="lbl">3 · La reputazione</p><h3>Si vede subito</h3><p>10.000 follower e 15 Mi piace: chi compra pubblicità o cerca partner lo controlla.</p></div>
- </div></div><div class="foot">Il punto · 5</div></section>
-
-<section id="profilo" style="padding-top:40px;padding-bottom:40px"><div class="w">
- <div><p class="ey rv">Il profilo</p><h2 class="rv d1">Offroad Club <span class="oro">Monaco News</span></h2>
- <p class="lead rv d2">Un profilo da testata: nome uguale al sito, biografia, rubriche in evidenza e un articolo al giorno in carosello.</p>
- <p class="hint rv d3"><b>Provalo:</b> tocca un post per sfogliare il carosello, tocca il logo per le storie video.</p></div>
- <div class="iph rv d2"><iframe src="../index.html" title="Anteprima del profilo Instagram" loading="lazy"></iframe></div>
-</div><div class="foot">Il punto · 6</div></section>
-
-<section><div class="w">
- <p class="ey rv">Un articolo al giorno</p><h2 class="rv d1">Dal magazine al profilo, <span class="oro">ci pensiamo noi</span></h2>
- <div class="flow">
-  <div class="st rv"><p class="n">1</p><h3>Esce l’articolo</h3><p>La redazione pubblica sul magazine, come oggi.</p></div>
-  <div class="st rv"><p class="n">2</p><h3>La grafica</h3><p>Prepariamo copertina e carosello nello stile del profilo.</p></div>
-  <div class="st rv"><p class="n">3</p><h3>Il testo</h3><p>Scriviamo la didascalia e controlliamo ogni dettaglio.</p></div>
-  <div class="st rv"><p class="n">4</p><h3>La programmazione</h3><p>Programmiamo noi il post ogni giorno, all’orario migliore.</p></div>
- </div>
- <p class="lead rv d4" style="color:var(--g)">Voi pensate agli articoli: dal magazine al profilo Instagram, ogni giorno, lo seguiamo noi.</p>
-</div><div class="foot">Il punto · 7</div></section>
-
+ </div></div><div class="foot">Il punto · 14</div></section>
 <section><div class="w">
  <p class="ey rv">Prossimi passi</p><h2 class="rv d1">Cosa decidiamo <span class="oro">insieme</span></h2>
  <div style="margin-top:30px;max-width:1000px">
@@ -154,7 +215,7 @@ nav a.on{background:var(--o);transform:scale(1.4)}
   <div class="step rv d4"><span class="n">4</span><p><b>La data</b> di lancio del profilo.</p></div>
  </div>
  <p class="lead rv d4">Vi proponiamo una breve videochiamata per decidere insieme.</p>
-</div><div class="foot">Il punto · 8</div></section>
+</div><div class="foot">Il punto · 15</div></section>
 
 <script>
 const S=[...document.querySelectorAll("section")],D=document.getElementById("dots");
