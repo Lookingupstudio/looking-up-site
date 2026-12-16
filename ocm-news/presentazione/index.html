@@ -132,6 +132,24 @@ nav a.on{background:var(--o);transform:scale(1.4)}
 .esp figcaption{opacity:0;transform:translateY(14px);transition:opacity .6s,transform .6s}.esp.open figcaption{opacity:1;transform:none;transition-delay:1s}
 .esp.open figure:nth-child(2) figcaption{transition-delay:1.15s}.esp.open figure:nth-child(3) figcaption{transition-delay:1.3s}.esp.open figure:nth-child(4) figcaption{transition-delay:1.45s}.esp.open figure:nth-child(5) figcaption{transition-delay:1.6s}
 .inx2{max-width:1100px;grid-template-columns:repeat(4,1fr);gap:26px}
+.esp figure{width:22%}.esp figure:nth-child(1){transform:translateX(153%) rotate(-4deg)}.esp figure:nth-child(2){transform:translateX(51%) rotate(-2deg)}.esp figure:nth-child(3){transform:translateX(-51%) rotate(2deg)}.esp figure:nth-child(4){transform:translateX(-153%) rotate(4deg)}
+.pd{position:absolute;left:-17px;z-index:3;width:34px;height:34px;border-radius:50%;background:var(--r);color:#fff;font-style:normal;font-weight:900;display:grid;place-items:center;font-size:15px;box-shadow:0 0 0 4px #0B0B0B;pointer-events:none;animation:pdp 2s infinite}
+@keyframes pdp{0%,100%{box-shadow:0 0 0 4px #0B0B0B,0 0 0 4px rgba(228,12,36,.5)}50%{box-shadow:0 0 0 4px #0B0B0B,0 0 0 14px rgba(228,12,36,0)}}
+.stp{margin-top:40px}.tabs4{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.tabs4 button{all:unset;cursor:pointer;position:relative;padding:18px 10px 16px 0;font-weight:900;text-transform:uppercase;font-size:clamp(14px,1.4vw,20px);color:#7d7668;border-top:3px solid #2a2620;transition:color .3s}
+.tabs4 button b{display:block;font-size:12px;letter-spacing:.2em;color:inherit;margin-bottom:6px}.tabs4 button.on{color:var(--a)}.tabs4 button.on b{color:var(--o)}
+.tabs4 i{position:absolute;left:0;top:-3px;height:3px;width:0;background:var(--o)}.tabs4 button.on i{animation:fill 5s linear forwards}.stp.stop .tabs4 button.on i{animation:none;width:100%}
+@keyframes fill{to{width:100%}}
+.pan{display:none;grid-template-columns:1.25fr 1fr;gap:50px;align-items:center;margin-top:30px;min-height:min(52vh,460px)}.pan.on{display:grid;animation:pin .6s ease}
+@keyframes pin{from{opacity:0;transform:translateY(16px)}}
+.tx h3{font-weight:900;text-transform:uppercase;font-size:clamp(24px,2.4vw,36px);color:var(--o)}.tx p{font-size:clamp(16px,1.4vw,20px);line-height:1.55;margin-top:14px;color:#D8D2C6}
+.vis{display:flex;justify-content:center;align-items:center}.vis .art{height:min(50vh,440px);border-radius:22px;box-shadow:0 0 0 7px #1a1815,0 30px 80px rgba(0,0,0,.6)}
+.car4{gap:12px}.car4 img{width:24%;border-radius:6px;box-shadow:0 20px 50px rgba(0,0,0,.6);animation:pin .6s ease both}.car4 img:nth-child(2){animation-delay:.15s}.car4 img:nth-child(3){animation-delay:.3s}.car4 img:nth-child(4){animation-delay:.45s}
+.cap{flex-direction:column;gap:22px;align-items:stretch}.ig{background:#000;border:1px solid #2a2620;border-radius:14px;padding:18px 20px;font-family:"Helvetica Neue",Arial,sans-serif;font-size:15px;line-height:1.45;color:#eee;min-height:110px}
+.ty{display:inline}.s4{display:flex;gap:10px;justify-content:center}.s4 img{width:18%;border-radius:8px}
+.wk{display:grid;grid-template-columns:repeat(7,1fr);gap:8px;width:100%}.wk div{text-align:center;animation:pin .5s ease both}.wk span{display:block;font-size:12px;letter-spacing:.15em;text-transform:uppercase;color:var(--g);margin-bottom:8px}.wk img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:5px}
+.wk div:nth-child(2){animation-delay:.1s}.wk div:nth-child(3){animation-delay:.2s}.wk div:nth-child(4){animation-delay:.3s}.wk div:nth-child(5){animation-delay:.4s}.wk div:nth-child(6){animation-delay:.5s}.wk div:nth-child(7){animation-delay:.6s}
+@media(max-width:860px){.tabs4{grid-template-columns:1fr 1fr}.pan{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -147,16 +165,22 @@ nav a.on{background:var(--o);transform:scale(1.4)}
 <section id="profilo" style="padding-top:40px;padding-bottom:40px"><div class="w">
  <div><p class="ey rv">1 · Il profilo</p><h2 class="rv d1">Provatelo <span class="oro">con le vostre mani</span></h2>
  <p class="lead rv d2">Oltre 90 articoli già pubblicati: il profilo parte dai primi nove, poi uno al giorno. Questo è il profilo vero, da toccare.</p>
- <div class="leg rv d3"><div><i>1</i>Tocca il logo in alto: si aprono le storie</div><div><i>2</i>Tocca un cerchio rosso: le storie in quella lingua, o Info con le firme</div><div><i>3</i>Tocca un post: si apre il carosello</div><div><i>4</i>Usa le frecce per sfogliare le slide</div></div></div>
- <div class="iph rv d2"><iframe src="../index.html" title="Anteprima del profilo Instagram" loading="lazy"></iframe></div>
+ <div class="leg rv d3"><div><i>1</i>Tocca il logo in alto: si aprono le storie</div><div><i>2</i>Tocca un cerchio rosso: le storie in quella lingua, o Info con le firme</div><div><i>3</i>Tocca un post: si apre il carosello</div><div><i>4</i>Dentro il post, usa le frecce per sfogliare le slide</div></div></div>
+ <div class="iph rv d2" style="position:relative"><i class="pd" style="top:105px">1</i><i class="pd" style="top:375px">2</i><i class="pd" style="top:545px">3</i><iframe src="../index.html" title="Anteprima del profilo Instagram" loading="lazy"></iframe></div>
 </div><div class="foot">Offroad Club Monaco News · 1</div></section>
 <section><div class="w">
- <p class="ey rv">2 · Il post</p> <p class="lead rv d2" style="max-width:900px">Un articolo vero, la Formula 1: scorri o tocca il post per aprirlo slide per slide. Ogni carosello usa foto diverse, dell’articolo e dell’archivio del magazine, ognuna con il suo credito.</p>
- <div class="esp" id="esp" title="Tocca per aprire e chiudere"><figure><img src="../img/a03-1.jpg" alt="" loading="lazy"><figcaption><p class="n">1</p><h3>La copertina</h3><p>Foto piena, categoria e titolo: ferma chi scorre.</p></figcaption></figure><figure><img src="../img/a03-2.jpg" alt="" loading="lazy"><figcaption><p class="n">2</p><h3>Il cuore</h3><p>L’attacco dell’articolo e una domanda che incuriosisce.</p></figcaption></figure><figure><img src="../img/a03-3.jpg" alt="" loading="lazy"><figcaption><p class="n">3</p><h3>Il dato</h3><p>Un numero che colpisce, spiegato in una riga.</p></figcaption></figure><figure><img src="../img/a03-4.jpg" alt="" loading="lazy"><figcaption><p class="n">4</p><h3>I punti</h3><p>La notizia in breve, punto per punto.</p></figcaption></figure><figure><img src="../img/a03-5.jpg" alt="" loading="lazy"><figcaption><p class="n">5</p><h3>L’invito</h3><p>Il logo e il rimando all’articolo completo.</p></figcaption></figure></div>
+ <p class="ey rv">2 · Il post</p> <p class="lead rv d2" style="max-width:900px">Un articolo vero, la Formula 1: scorri o tocca il post per aprirlo slide per slide. Tutti i caroselli seguono la stessa struttura in quattro slide, con foto diverse, dell’articolo e dell’archivio del magazine, ognuna con il suo credito.</p>
+ <div class="esp" id="esp" title="Tocca per aprire e chiudere"><figure><img src="../img/a03-1.jpg" alt="" loading="lazy"><figcaption><p class="n">1</p><h3>La copertina</h3><p>Foto piena, categoria e titolo: ferma chi scorre.</p></figcaption></figure><figure><img src="../img/a03-2.jpg" alt="" loading="lazy"><figcaption><p class="n">2</p><h3>Il cuore</h3><p>L’attacco dell’articolo e una domanda che incuriosisce.</p></figcaption></figure><figure><img src="../img/a03-3.jpg" alt="" loading="lazy"><figcaption><p class="n">3</p><h3>Il focus</h3><p>Un numero, un volto o i punti chiave: cambia in base all’articolo.</p></figcaption></figure><figure><img src="../img/a03-5.jpg" alt="" loading="lazy"><figcaption><p class="n">4</p><h3>L’invito</h3><p>Il logo e il rimando all’articolo completo, link in bio.</p></figcaption></figure></div>
 </div><div class="foot">Offroad Club Monaco News · 2</div></section>
 <section><div class="w">
  <p class="ey rv">3 · Ogni giorno</p><h2 class="rv d1">Dal magazine al profilo, <span class="oro">ci pensiamo noi</span></h2>
- <div class="emo"><div class="rv d1"><p class="n">01</p><h3>La notizia nasce</h3></div><div class="rv d2"><p class="n">02</p><h3>Prende forma</h3></div><div class="rv d3"><p class="n">03</p><h3>Trova le parole</h3></div><div class="rv d4"><p class="n">04</p><h3>Arriva, ogni giorno</h3></div></div>
+ <div class="stp rv d2" id="stp">
+  <div class="tabs4"><button class="on"><b>01</b>La notizia nasce<i></i></button><button><b>02</b>Prende forma<i></i></button><button><b>03</b>Trova le parole<i></i></button><button><b>04</b>Arriva, ogni giorno<i></i></button></div>
+  <div class="pan on"><div class="vis"><img class="art" src="rif/step-articolo.jpg" alt=""></div><div class="tx"><h3>La notizia nasce</h3><p>La redazione pubblica l’articolo sul magazine, come sempre. Per voi non cambia nulla: da qui in poi ci pensiamo noi.</p></div></div>
+  <div class="pan"><div class="vis car4"><img src="../img/a03-1.jpg" alt=""><img src="../img/a03-2.jpg" alt=""><img src="../img/a03-3.jpg" alt=""><img src="../img/a03-5.jpg" alt=""></div><div class="tx"><h3>Prende forma</h3><p>Leggiamo l’articolo, scegliamo le foto e costruiamo il carosello nello stile della testata: copertina, cuore, focus e invito.</p></div></div>
+  <div class="pan"><div class="vis cap"><div class="ig"><b>offroadclubmonaconews</b> <span class="ty">Formula 1, dimmi quanto corri e ti dico come ti pago. Viaggio negli stipendi dei top driver.<br><br>L’articolo completo è al link in bio.</span></div><div class="s4"><img src="rif/storia-it.jpg" alt=""><img src="rif/storia-fr.jpg" alt=""><img src="rif/storia-en.jpg" alt=""><img src="rif/storia-de.jpg" alt=""></div></div><div class="tx"><h3>Trova le parole</h3><p>Scriviamo la didascalia e le storie in quattro lingue, ognuna con il link all’articolo nella lingua giusta.</p></div></div>
+  <div class="pan"><div class="vis wk"><div><span>Lun</span><img src="../img/a03-1.jpg" alt=""></div><div><span>Mar</span><img src="../img/a02-1.jpg" alt=""></div><div><span>Mer</span><img src="../img/a01-1.jpg" alt=""></div><div><span>Gio</span><img src="../img/a04-1.jpg" alt=""></div><div><span>Ven</span><img src="../img/a05-1.jpg" alt=""></div><div><span>Sab</span><img src="../img/a06-1.jpg" alt=""></div><div><span>Dom</span><img src="../img/a07-1.jpg" alt=""></div></div><div class="tx"><h3>Arriva, ogni giorno</h3><p>Programmiamo post e storie all’orario migliore, un articolo al giorno. Voi vedete solo il risultato, sul profilo.</p></div></div>
+ </div>
 </div><div class="foot">Offroad Club Monaco News · 3</div></section>
 <section><div class="w">
  <p class="ey rv">4 · Il colore</p><h2 class="rv d1">Il rosso <span class="oro">delle notizie</span></h2>
@@ -199,6 +223,11 @@ const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.targ
   if(e.target.id==="ads")e.target.querySelectorAll(".bar").forEach((b,i)=>setTimeout(()=>b.style.height=b.dataset.h+"%",400+i*180));
   const k=S.indexOf(e.target);D.querySelectorAll("a").forEach((a,j)=>a.classList.toggle("on",j===k))}}),{threshold:.35});
 S.forEach(s=>io.observe(s));
+const P4=document.getElementById("stp");if(P4){const B=[...P4.querySelectorAll(".tabs4 button")],Q=[...P4.querySelectorAll(".pan")];let k=0,t=null;
+const go=j=>{k=j;B.forEach((b,i)=>{b.classList.toggle("on",i===j)});Q.forEach((p,i)=>p.classList.toggle("on",i===j));const y=Q[j].querySelector(".ty");if(y){const h=y.dataset.h||(y.dataset.h=y.innerHTML);const txt=h.split("<br><br>");let n=0;const full=txt.join("\n\n");y.textContent="";clearInterval(y._t);y._t=setInterval(()=>{n+=2;y.innerHTML=full.slice(0,n).replace(/\n/g,"<br>");if(n>=full.length)clearInterval(y._t)},30)}};
+const auto=()=>{clearInterval(t);t=setInterval(()=>go((k+1)%4),5000)};
+B.forEach((b,i)=>b.onclick=()=>{P4.classList.add("stop");clearInterval(t);go(i)});
+new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting&&!P4.classList.contains("stop")){go(0);auto()}else clearInterval(t)}),{threshold:.5}).observe(P4)}
 const E=document.getElementById("esp");if(E){E.onclick=()=>E.classList.toggle("open");new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting&&e.intersectionRatio>.5&&!E.dataset.d){E.dataset.d=1;setTimeout(()=>E.classList.add("open"),500)}}),{threshold:[.5]}).observe(E)}
 </script>
 </body>
