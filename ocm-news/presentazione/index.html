@@ -113,8 +113,8 @@ nav a.on{background:var(--o);transform:scale(1.4)}
 .leg{margin-top:30px;display:grid;gap:14px}.leg div{display:flex;gap:16px;align-items:center;font-size:clamp(15px,1.25vw,18px);color:#D8D2C6}.leg i{flex:none;width:34px;height:34px;border-radius:50%;background:var(--r);color:#fff;font-style:normal;font-weight:900;display:grid;place-items:center;font-size:15px}
 .esp{display:flex;justify-content:center;margin-top:50px;padding-bottom:10px}.esp figure{margin:0 -1.2%;width:21%;position:relative;transition:transform .9s cubic-bezier(.2,.7,.2,1) .3s,margin .9s cubic-bezier(.2,.7,.2,1) .3s}
 .esp img{width:100%;display:block;border-radius:8px;box-shadow:0 30px 70px rgba(0,0,0,.7)}
-.esp figure:nth-child(1){transform:rotate(-6deg) translateY(30px);z-index:1}.esp figure:nth-child(2){transform:rotate(-3deg) translateY(10px);z-index:2}.esp figure:nth-child(3){z-index:3}.esp figure:nth-child(4){transform:rotate(3deg) translateY(10px);z-index:2}.esp figure:nth-child(5){transform:rotate(6deg) translateY(30px);z-index:1}
-.in .esp figure{margin:0 1%}.in .esp figure:nth-child(n){transform:none}
+
+
 .esp figcaption{margin-top:18px;text-align:center}.esp .n{font-weight:900;color:var(--r);font-size:13px;letter-spacing:.2em}.esp h3{font-weight:900;text-transform:uppercase;font-size:15px;margin:6px 0}.esp p{font-size:13.5px;line-height:1.45;color:var(--g)}
 .emo{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:70px}.emo div{border-top:3px solid var(--o);padding:26px 26px 0 0}.emo .n{font-weight:900;color:var(--o);font-size:14px;letter-spacing:.2em}.emo h3{font-weight:900;text-transform:uppercase;font-size:clamp(22px,2.2vw,34px);line-height:1.05;margin-top:14px}
 .vst{display:grid;grid-template-columns:1.1fr 1fr 1fr;gap:28px;margin-top:46px;align-items:end}.vst figure{margin:0}.vst img{width:100%;display:block;border-radius:10px}.vst .lg{border-radius:50%;max-width:300px;margin:0 auto;box-shadow:0 0 0 4px #2a2620,0 30px 80px rgba(228,12,36,.25)}
@@ -124,6 +124,14 @@ nav a.on{background:var(--o);transform:scale(1.4)}
 .fbw{width:100%;border-radius:12px;margin-top:30px;display:block;box-shadow:0 30px 80px rgba(0,0,0,.5)}
 @media(max-width:860px){.emo,.vst,.dove,.inx2{grid-template-columns:1fr 1fr}.esp{flex-wrap:wrap}.esp figure{width:46%}}
 .stx{max-width:calc(4 * 30vh + 66px)}.inx2{max-width:calc(4 * 16.5vh + 60px)}.fbw{max-height:66vh;object-fit:cover;object-position:top}.dove img{width:min(400px,34vw)}.emo h3{font-size:clamp(26px,3vw,46px)}
+
+.esp{cursor:pointer}.esp figure,.in .esp figure{margin:0 1%;transition:transform 1.1s cubic-bezier(.2,.8,.2,1)}
+.esp figure:nth-child(1){transform:translateX(204%) rotate(-4deg)}.esp figure:nth-child(2){transform:translateX(102%) rotate(-2deg)}.esp figure:nth-child(3){transform:none}.esp figure:nth-child(4){transform:translateX(-102%) rotate(2deg)}.esp figure:nth-child(5){transform:translateX(-204%) rotate(4deg)}
+.esp figure:nth-child(1){z-index:5}.esp figure:nth-child(2){z-index:4}.esp figure:nth-child(3){z-index:3}.esp figure:nth-child(4){z-index:2}.esp figure:nth-child(5){z-index:1}
+.esp.open figure:nth-child(n){transform:none}.esp.open figure:nth-child(2){transition-delay:.08s}.esp.open figure:nth-child(3){transition-delay:.16s}.esp.open figure:nth-child(4){transition-delay:.24s}.esp.open figure:nth-child(5){transition-delay:.32s}
+.esp figcaption{opacity:0;transform:translateY(14px);transition:opacity .6s,transform .6s}.esp.open figcaption{opacity:1;transform:none;transition-delay:1s}
+.esp.open figure:nth-child(2) figcaption{transition-delay:1.15s}.esp.open figure:nth-child(3) figcaption{transition-delay:1.3s}.esp.open figure:nth-child(4) figcaption{transition-delay:1.45s}.esp.open figure:nth-child(5) figcaption{transition-delay:1.6s}
+.inx2{max-width:1100px;grid-template-columns:repeat(4,1fr);gap:26px}
 </style>
 </head>
 <body>
@@ -143,52 +151,46 @@ nav a.on{background:var(--o);transform:scale(1.4)}
  <div class="iph rv d2"><iframe src="../index.html" title="Anteprima del profilo Instagram" loading="lazy"></iframe></div>
 </div><div class="foot">Offroad Club Monaco News · 1</div></section>
 <section><div class="w">
- <p class="ey rv">2 · Il post</p><h2 class="rv d1">Un articolo, <span class="oro">esploso</span></h2>
- <p class="lead rv d2" style="max-width:900px">Prendiamo un articolo vero, la Formula 1, e lo apriamo slide per slide. Ogni carosello usa foto diverse, dell’articolo e dell’archivio del magazine, ognuna con il suo credito.</p>
- <div class="esp rv d3"><figure><img src="../img/a03-1.jpg" alt="" loading="lazy"><figcaption><p class="n">1</p><h3>La copertina</h3><p>Foto piena, categoria e titolo: ferma chi scorre.</p></figcaption></figure><figure><img src="../img/a03-2.jpg" alt="" loading="lazy"><figcaption><p class="n">2</p><h3>Il cuore</h3><p>L’attacco dell’articolo e una domanda che incuriosisce.</p></figcaption></figure><figure><img src="../img/a03-3.jpg" alt="" loading="lazy"><figcaption><p class="n">3</p><h3>Il dato</h3><p>Un numero che colpisce, spiegato in una riga.</p></figcaption></figure><figure><img src="../img/a03-4.jpg" alt="" loading="lazy"><figcaption><p class="n">4</p><h3>I punti</h3><p>La notizia in breve, punto per punto.</p></figcaption></figure><figure><img src="../img/a03-5.jpg" alt="" loading="lazy"><figcaption><p class="n">5</p><h3>L’invito</h3><p>Il logo e il rimando all’articolo completo.</p></figcaption></figure></div>
+ <p class="ey rv">2 · Il post</p> <p class="lead rv d2" style="max-width:900px">Un articolo vero, la Formula 1: scorri o tocca il post per aprirlo slide per slide. Ogni carosello usa foto diverse, dell’articolo e dell’archivio del magazine, ognuna con il suo credito.</p>
+ <div class="esp" id="esp" title="Tocca per aprire e chiudere"><figure><img src="../img/a03-1.jpg" alt="" loading="lazy"><figcaption><p class="n">1</p><h3>La copertina</h3><p>Foto piena, categoria e titolo: ferma chi scorre.</p></figcaption></figure><figure><img src="../img/a03-2.jpg" alt="" loading="lazy"><figcaption><p class="n">2</p><h3>Il cuore</h3><p>L’attacco dell’articolo e una domanda che incuriosisce.</p></figcaption></figure><figure><img src="../img/a03-3.jpg" alt="" loading="lazy"><figcaption><p class="n">3</p><h3>Il dato</h3><p>Un numero che colpisce, spiegato in una riga.</p></figcaption></figure><figure><img src="../img/a03-4.jpg" alt="" loading="lazy"><figcaption><p class="n">4</p><h3>I punti</h3><p>La notizia in breve, punto per punto.</p></figcaption></figure><figure><img src="../img/a03-5.jpg" alt="" loading="lazy"><figcaption><p class="n">5</p><h3>L’invito</h3><p>Il logo e il rimando all’articolo completo.</p></figcaption></figure></div>
 </div><div class="foot">Offroad Club Monaco News · 2</div></section>
 <section><div class="w">
  <p class="ey rv">3 · Ogni giorno</p><h2 class="rv d1">Dal magazine al profilo, <span class="oro">ci pensiamo noi</span></h2>
  <div class="emo"><div class="rv d1"><p class="n">01</p><h3>La notizia nasce</h3></div><div class="rv d2"><p class="n">02</p><h3>Prende forma</h3></div><div class="rv d3"><p class="n">03</p><h3>Trova le parole</h3></div><div class="rv d4"><p class="n">04</p><h3>Arriva, ogni giorno</h3></div></div>
 </div><div class="foot">Offroad Club Monaco News · 3</div></section>
 <section><div class="w">
- <p class="ey rv">4 · La foto profilo</p><h2 class="rv d1">Scegliete <span class="oro">voi</span></h2>
- <p class="lead rv d2" style="max-width:900px">Non snaturiamo il logo: cambiamo solo la sua veste. Il badge del club resta identico, cambia quello che gli sta intorno.</p>
- <div class="sc4"><div class="rv d1"><img class="big" src="rif/scelta-meta.jpg" alt="" loading="lazy"><p class="n">1</p><b>Il badge su rosso e bianco</b><span>Come le storie in evidenza</span></div><div class="rv d2"><img class="big" src="rif/scelta-strisce.jpg" alt="" loading="lazy"><p class="n">2</p><b>Il badge con le strisce</b><span>Gli scacchi bianchi e rossi del club</span></div><div class="rv d3"><img class="big" src="rif/scelta-nero.jpg" alt="" loading="lazy"><p class="n">3</p><b>Logo con NEWS, su nero</b><span>Il nome della testata nel cerchio</span></div><div class="rv d4"><img class="big" src="rif/scelta-panna.jpg" alt="" loading="lazy"><p class="n">4</p><b>Logo con NEWS, su panna</b><span>La versione chiara</span></div></div>
-</div><div class="foot">Offroad Club Monaco News · 4</div></section>
-<section><div class="w">
- <p class="ey rv">5 · Il colore</p><h2 class="rv d1">Il rosso <span class="oro">delle notizie</span></h2>
+ <p class="ey rv">4 · Il colore</p><h2 class="rv d1">Il rosso <span class="oro">delle notizie</span></h2>
  <p class="lead rv d2" style="max-width:900px">Le grandi testate, internazionali e locali, usano il rosso nella foto profilo: nel feed è il colore che dice “notizie”.</p>
  <div class="rn"><div class="rv d1"><img src="rif/bbcnews.jpg" alt="BBC News" loading="lazy"><b>BBC News</b><span>31,5 mln follower</span></div><div class="rv d2"><img src="rif/cnn.jpg" alt="CNN" loading="lazy"><b>CNN</b><span>24,3 mln follower</span></div><div class="rv d3"><img src="rif/foxnews.jpg" alt="Fox News" loading="lazy"><b>Fox News</b><span>12,6 mln follower</span></div><div class="rv d4"><img src="rif/theeconomist.jpg" alt="The Economist" loading="lazy"><b>The Economist</b><span>9 mln follower</span></div><div class="rv d1"><img src="rif/skynews.jpg" alt="Sky News" loading="lazy"><b>Sky News</b><span>3,4 mln follower</span></div><div class="rv d2"><img src="rif/vaticannews.jpg" alt="Vatican News" loading="lazy"><b>Vatican News</b><span>3 mln follower</span></div><div class="rv d3"><img src="rif/skytg24.jpg" alt="Sky TG24" loading="lazy"><b>Sky TG24</b><span>1,7 mln follower</span></div><div class="rv d4"><img src="rif/monacomatin.jpg" alt="Monaco Matin" loading="lazy"><b>Monaco Matin</b><span>82.200 follower</span></div></div>
-</div><div class="foot">Offroad Club Monaco News · 5</div></section>
+</div><div class="foot">Offroad Club Monaco News · 4</div></section>
 <section><div class="w">
- <p class="ey rv">6 · La nostra veste</p><h2 class="rv d1">Il rosso <span class="oro">diventa la scia</span></h2>
+ <p class="ey rv">5 · La nostra veste</p><h2 class="rv d1">Il rosso <span class="oro">diventa la scia</span></h2>
  <p class="lead rv d2" style="max-width:900px">Per Offroad Club Monaco News il rosso è <b>The Wake</b>: il segno che il club lascia dove passa, ora fatto di notizie.</p>
  <div class="vst"><figure class="rv d1"><img class="lg" src="rif/logo-scelto.jpg" alt="" loading="lazy"><h3>Rosso e bianco</h3><p>Il logo diviso a metà, come la bandiera di Monaco.</p></figure>
  <figure class="rv d2"><img src="rif/riga-evidenze.jpg" alt="" loading="lazy"><h3>La scia</h3><p>Il filo rosso che lega foto profilo, evidenze e post.</p></figure>
  <figure class="rv d3"><img src="rif/fb-copertina.jpg" alt="" loading="lazy"><h3>La bandiera a scacchi</h3><p>Decora i bordi e i dettagli: copertina, storie, chiusure.</p></figure></div>
-</div><div class="foot">Offroad Club Monaco News · 6</div></section>
+</div><div class="foot">Offroad Club Monaco News · 5</div></section>
 <section><div class="w">
- <p class="ey rv">7 · Le storie in evidenza</p><h2 class="rv d1">Una per lingua, <span class="oro">più Info</span></h2>
+ <p class="ey rv">6 · Le storie in evidenza</p><h2 class="rv d1">Una per lingua, <span class="oro">più Info</span></h2>
  <div class="dove"><img class="rv d2" src="rif/dove-evidenze.jpg" alt="" loading="lazy"><div>
  <p class="lead rv d2">Sono i cerchi rossi subito sotto la biografia, la prima cosa che si vede aprendo il profilo.</p>
  <ul class="rv d3" style="margin-top:24px"><li><b>ITA, FRA, ENG, DEU</b>: le storie degli articoli, ognuna nella sua lingua.</li><li><b>Info</b>: il magazine, il direttore e le firme.</li></ul></div></div>
-</div><div class="foot">Offroad Club Monaco News · 7</div></section>
+</div><div class="foot">Offroad Club Monaco News · 6</div></section>
 <section><div class="w">
- <p class="ey rv">8 · Le storie</p><h2 class="rv d1">Fino a 4 storie <span class="oro">al giorno</span></h2>
+ <p class="ey rv">7 · Le storie</p><h2 class="rv d1">Fino a 4 storie <span class="oro">al giorno</span></h2>
  <p class="lead rv d2" style="max-width:900px">Per ogni articolo fino a quattro storie al giorno, una per lingua: italiano, francese, inglese e tedesco. Ognuna resta nella sua evidenza. Lo sfondo sfocato invoglia ad aprirla e il link porta all’articolo nella lingua giusta.</p>
  <div class="stx"><figure class="rv d1"><img src="rif/storia-it.jpg" alt="" loading="lazy"><p>Leggi in italiano</p></figure><figure class="rv d2"><img src="rif/storia-fr.jpg" alt="" loading="lazy"><p>Lire en français</p></figure><figure class="rv d3"><img src="rif/storia-en.jpg" alt="" loading="lazy"><p>Read in English</p></figure><figure class="rv d4"><img src="rif/storia-de.jpg" alt="" loading="lazy"><p>Auf Deutsch lesen</p></figure></div>
-</div><div class="foot">Offroad Club Monaco News · 8</div></section>
+</div><div class="foot">Offroad Club Monaco News · 7</div></section>
 <section><div class="w">
- <p class="ey rv">9 · Info</p><h2 class="rv d1">Il magazine <span class="oro">e le sue firme</span></h2>
+ <p class="ey rv">8 · Info</p><h2 class="rv d1">Il magazine <span class="oro">e le sue firme</span></h2>
  <p class="lead rv d2" style="max-width:900px">Dentro Info: una storia di presentazione, una per il direttore e una per ogni firma, con il tema che segue. Le foto dei redattori le aggiungiamo appena ce le mandate.</p>
  <div class="inx2"><img class="rv d1" src="rif/info-00-chi-siamo.jpg" alt="" loading="lazy"><img class="rv d2" src="rif/info-00b-andrea-munari.jpg" alt="" loading="lazy"><img class="rv d3" src="rif/info-01-alessandra-tosca.jpg" alt="" loading="lazy"><img class="rv d4" src="rif/info-02-andrea-carteny.jpg" alt="" loading="lazy"><img class="rv d4" src="rif/info-03-annalisa-tarquini-poli.jpg" alt="" loading="lazy"><img class="rv d4" src="rif/info-04-maurizio-abbati.jpg" alt="" loading="lazy"><img class="rv d4" src="rif/info-05-maurizio-dimaggio.jpg" alt="" loading="lazy"><img class="rv d4" src="rif/info-06-paolo-ciccarone.jpg" alt="" loading="lazy"></div>
-</div><div class="foot">Offroad Club Monaco News · 9</div></section>
+</div><div class="foot">Offroad Club Monaco News · 8</div></section>
 <section><div class="w">
- <p class="ey rv">10 · Facebook</p><h2 class="rv d1">Anche Facebook <span class="oro">cambia veste</span></h2>
- <p class="lead rv d2" style="max-width:900px">Rinnoviamo anche la pagina Facebook: copertina nera con il logo e la striscia a scacchi, la stessa foto profilo e gli stessi caroselli, con il link diretto all’articolo.</p>
+ <p class="ey rv">9 · Facebook</p><h2 class="rv d1">Anche Facebook, <span class="oro">coordinato</span></h2>
+ <p class="lead rv d2" style="max-width:900px">La pagina Facebook si coordina con Instagram: copertina nera con il logo e la striscia a scacchi, la stessa foto profilo e gli stessi caroselli, con il link diretto all’articolo.</p>
  <img class="fbw rv d3" src="rif/fb-pagina-ampia.jpg" alt="" loading="lazy">
-</div><div class="foot">Offroad Club Monaco News · 10</div></section>
+</div><div class="foot">Offroad Club Monaco News · 9</div></section>
 
 <script>
 const S=[...document.querySelectorAll("section")],D=document.getElementById("dots");
@@ -197,6 +199,7 @@ const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.targ
   if(e.target.id==="ads")e.target.querySelectorAll(".bar").forEach((b,i)=>setTimeout(()=>b.style.height=b.dataset.h+"%",400+i*180));
   const k=S.indexOf(e.target);D.querySelectorAll("a").forEach((a,j)=>a.classList.toggle("on",j===k))}}),{threshold:.35});
 S.forEach(s=>io.observe(s));
+const E=document.getElementById("esp");if(E){E.onclick=()=>E.classList.toggle("open");new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting&&e.intersectionRatio>.5&&!E.dataset.d){E.dataset.d=1;setTimeout(()=>E.classList.add("open"),500)}}),{threshold:[.5]}).observe(E)}
 </script>
 </body>
 </html>
